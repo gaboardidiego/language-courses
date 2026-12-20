@@ -91,7 +91,7 @@ function shell(content, completed, warning) {
     .join('');
   return `
     <aside class="sidebar">
-      <a class="brand" href="#/" aria-label="Lugha home"><span class="brand-mark">l<span>.</span></span><span>lugha<span class="brand-period">.</span></span></a>
+      <a class="brand" href="#/languages" aria-label="Lugha home"><span class="brand-mark">l<span>.</span></span><span>lugha<span class="brand-period">.</span></span></a>
       <div class="sidebar-section">
         <p class="side-label">YOUR LEARNING SPACE</p>
         <a class="side-link active" href="#/">${icon('book')} <span>My course</span> ${icon('chevron', 'side-chevron')}</a>
@@ -109,13 +109,34 @@ function shell(content, completed, warning) {
       </div>
     </aside>
     <main class="main">
-      <div class="topbar"><span>LANGUAGE COURSES</span>${courses.length > 1 ? `<label class="course-picker">COURSE <select data-course-select aria-label="Choose a language and course">${courses.map((item) => `<option value="${escapeHtml(item.id)}" ${item.id === course.id ? 'selected' : ''}>${escapeHtml(item.language)} · ${escapeHtml(item.level)}</option>`).join('')}</select></label>` : `<span class="topbar-right">${escapeHtml(course.language.toUpperCase())} · ${escapeHtml(course.level)}</span>`}</div>
+      <div class="topbar"><a class="all-languages-link" href="#/languages">← All languages</a>${courses.length > 1 ? `<label class="course-picker">COURSE <select data-course-select aria-label="Choose a language and course">${courses.map((item) => `<option value="${escapeHtml(item.id)}" ${item.id === course.id ? 'selected' : ''}>${escapeHtml(item.language)} · ${escapeHtml(item.level)}</option>`).join('')}</select></label>` : `<span class="topbar-right">${escapeHtml(course.language.toUpperCase())} · ${escapeHtml(course.level)}</span>`}</div>
       <div class="main-inner">
         <div class="storage-warning" id="storage-warning" role="status" ${warning ? '' : 'hidden'}>${escapeHtml(warning)}</div>
         ${content}
         <footer class="footer"><span>Lugha language courses</span><span>Progress is saved on this device.</span></footer>
       </div>
     </main>`;
+}
+
+function languagesPage() {
+  const cards = courses
+    .map((item) => {
+      const lessonCount = item.units.reduce((count, unit) => count + unit.lessons.length, 0);
+      return `<a class="language-card" href="?course=${encodeURIComponent(item.id)}#/" data-select-course="${escapeHtml(item.id)}">
+        <span class="language-card-icon" aria-hidden="true">${escapeHtml(item.language[0])}</span>
+        <span class="language-card-copy"><span class="eyebrow">${escapeHtml(item.localName)} · ${escapeHtml(item.level)}</span><strong>${escapeHtml(item.language)}</strong><span>${lessonCount} lessons · ${escapeHtml(item.levelName)}</span></span>
+        ${icon('arrow')}
+      </a>`;
+    })
+    .join('');
+  return `<div class="languages-page">
+    <header class="languages-header"><a class="brand" href="#/languages" aria-label="Lugha home"><span class="brand-mark">l<span>.</span></span><span>lugha<span class="brand-period">.</span></span></a><span>LANGUAGE COURSES</span></header>
+    <main class="languages-main">
+      <section class="languages-intro"><p class="eyebrow">YOUR LEARNING SPACE</p><h1>Choose your language<span>.</span></h1><p>Build your skills with practical lessons, listening, and exercises at your own pace.</p></section>
+      <section class="languages-section"><div class="section-heading"><div><p class="eyebrow">AVAILABLE COURSES</p><h2>Start your journey<span>.</span></h2><p>Select a course to see its learning path.</p></div></div><div class="languages-grid">${cards}</div></section>
+      <footer class="footer"><span>Lugha language courses</span><span>Progress is saved on this device.</span></footer>
+    </main>
+  </div>`;
 }
 
 function firstIncomplete(completed) {
@@ -244,6 +265,11 @@ function nextLink(kind, id) {
 
 function findRoute() {
   const [kind, id] = location.hash.replace(/^#\/?/, '').split('/');
+  if (
+    kind === 'languages' ||
+    (!location.hash && !new URLSearchParams(location.search).has('course'))
+  )
+    return { kind: 'languages' };
   if (!kind) return { kind: 'overview' };
   const unit = course.units.find(
     (item) => item.id === id || item.lessons.some((lesson) => lesson.id === id),
@@ -268,6 +294,10 @@ export function initApp(root, getStorage = () => localStorage) {
   function render() {
     if (globalThis.speechSynthesis) globalThis.speechSynthesis.cancel();
     route = findRoute();
+    if (route.kind === 'languages') {
+      root.innerHTML = languagesPage();
+      return;
+    }
     let content;
     if (route.kind === 'overview') content = overview(state.completed);
     else if (route.kind === 'lesson')
@@ -370,7 +400,7 @@ export function initApp(root, getStorage = () => localStorage) {
 
   function selectCourse(id) {
     const selected = courses.find((item) => item.id === id);
-    if (!selected || selected.id === course.id) return;
+    if (!selected || (selected.id === course.id && route.kind !== 'languages')) return;
     const url = new URL(location.href);
     url.searchParams.set('course', selected.id);
     url.hash = '#/';
@@ -387,7 +417,17 @@ export function initApp(root, getStorage = () => localStorage) {
 
   root.addEventListener('click', (event) => {
     const button = event.target.closest('[data-select-course]');
-    if (button) selectCourse(button.dataset.selectCourse);
+    if (
+      !button ||
+      event.button !== 0 ||
+      event.metaKey ||
+      event.ctrlKey ||
+      event.shiftKey ||
+      event.altKey
+    )
+      return;
+    if (button.tagName === 'A') event.preventDefault();
+    selectCourse(button.dataset.selectCourse);
   });
 
   globalThis.addEventListener('popstate', () => {

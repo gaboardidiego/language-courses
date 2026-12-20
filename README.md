@@ -1,15 +1,18 @@
 # Lugha
 
-A static, mobile-friendly language-learning site. Swahili A1.1 contains 34 original lessons,
-with vocabulary, reading, listening, offline speaking and writing practice, eight summaries and
-eight check-ins. A1.1 is the first part of this course's A1, not a separate official CEFR level;
-the rest of A1 and A2–C1 are not yet available.
+A static, mobile-friendly language-learning site with Swahili and Italian A1.1 courses. Both
+include vocabulary, reading, listening, offline speaking and writing practice, unit summaries and
+check-ins. A1.1 is the first part of each course's A1, not a separate official CEFR level; the
+rest of A1 and A2–C1 are not yet available.
 
 The course introduces pronunciation, greetings, personal information, family, food, routines,
 dates, directions, shopping, numbers and whole-hour times. It also introduces present-tense
 statements and negatives for people, and phrases for asking someone to repeat slowly. These
 topics are a practical first-stage syllabus, not a guarantee of complete A1 proficiency.
-Independent conversation, further grammar and broader vocabulary need continued study and practice.
+Italian introduces sounds and spelling, introductions, people and family, articles and agreement,
+everyday routines, food, directions, dates, and making plans. It also introduces common
+present-tense verbs, simple negatives and requests. Independent conversation, further grammar
+and broader vocabulary need continued study and practice in both languages.
 
 ## Run and check locally
 
@@ -20,7 +23,8 @@ npm ci
 npm run dev
 ```
 
-Open the address printed by Vite. Before pushing, run:
+Open the address printed by Vite and choose a language from the home page. Use “All languages”
+to return to the course selector. Before pushing, run:
 
 ```sh
 npm run format:check
@@ -38,9 +42,9 @@ The site warns if it cannot read or save progress.
 ## Listening audio
 
 Each listening lesson includes a transcript and translation. If generated recordings have not been
-added, the site uses an installed Swahili browser voice when one is available. Voice availability
-and quality depend on the device; if no Swahili voice is installed, the transcript remains
-available.
+added, the site uses an installed voice in the course language when one is available. Voice
+availability and quality depend on the device; if no suitable voice is installed, the transcript
+remains available.
 
 To generate MP3 recordings with the OpenAI API, use an account with API access and sufficient
 credits. This sends the listening transcripts to OpenAI and may incur charges. The audio is
@@ -95,3 +99,5 @@ The A1 learning goal is based on the
 [Council of Europe CEFR global scale](https://www.coe.int/en/web/common-european-framework-reference-languages/table-1-cefr-3.3-common-reference-levels-global-scale/).
 The choice of beginner topics was also informed by the
 [University of Queensland Swahili Level 1 course outline](https://iml.uq.edu.au/files/47013/Swahili%20Level%201%20-%20Web%20Content%20current%202026.pdf).
+Italian topics were informed by the
+[Free University of Bozen-Bolzano Italian A1.1 syllabus](https://guide.unibz.it/assets/languages/language-courses/syllabi-single-modules/Syllabi-Italiano/Syllabus_Italiano_A1.1.pdf).
