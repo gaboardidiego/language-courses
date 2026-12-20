@@ -239,6 +239,10 @@ export const unit5 = {
           heading: 'Listen for the order and the amount',
           body: 'Kisha means “then.” Listen for the order of the directions, then for the item and its price. Moja is one, tano is five, and kumi is ten. The price you will hear is imaginary.',
           examples: [
+            { text: 'kisha', en: 'then' },
+            { text: 'moja', en: 'one' },
+            { text: 'tano', en: 'five' },
+            { text: 'kumi', en: 'ten' },
             { text: 'Mkate ni bei gani?', en: 'How much is the bread?' },
             { text: 'Ni shilingi kumi.', en: 'It is ten shillings.' },
           ],

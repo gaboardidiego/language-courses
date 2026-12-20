@@ -1,5 +1,6 @@
 import { courses } from './content/index.js';
 import audioManifest from './audio-manifest.json';
+import { vocabularyAudioId, vocabularyAudioText } from './vocabulary-audio.js';
 import {
   activityProgress,
   exerciseKey,
@@ -228,12 +229,18 @@ function detailHeader(kicker, title, intro) {
   return `<a class="back-link" href="#/">${icon('back')} Back to your learning path</a><div class="detail-heading"><p class="eyebrow">${kicker}</p><h1>${escapeHtml(title)}<span>.</span></h1><p>${escapeHtml(intro)}</p></div>`;
 }
 
+function exampleMarkup(example) {
+  const text = vocabularyAudioText(example);
+  const id = vocabularyAudioId(course.id, text);
+  return `<div class="example"><div class="example-copy"><strong lang="${escapeHtml(course.audioLocale)}">${escapeHtml(example.text)}</strong><span>${escapeHtml(example.en)}</span></div><button class="example-audio" type="button" data-vocabulary-audio="${escapeHtml(id)}" data-vocabulary-text="${escapeHtml(text)}" aria-label="Listen to ${escapeHtml(example.text)}" title="Listen" disabled>${icon('volume')}</button></div>`;
+}
+
 function lessonPage(lesson, unit, completed) {
   const progress = activityProgress(lesson, completed);
   return `${detailHeader(`${escapeHtml(unit.title.toUpperCase())} <span class="eyebrow-line"></span> ${escapeHtml(lesson.skill.toUpperCase())}`, lesson.title, lesson.intro)}
     <div class="lesson-layout"><div class="lesson-main">
       <div class="lesson-info"><span>${icon(skillIcons[lesson.skill])} ${escapeHtml(lesson.skill)}</span><span>${icon('clock')} ${lesson.duration} min</span><span>${icon('spark')} ${escapeHtml(course.level)} beginner</span></div>
-      <section class="learn-section"><div class="content-heading"><span class="section-index">01</span><div><p class="eyebrow">LESSON CONTENT</p><h2>Key concepts<span>.</span></h2></div></div>${lesson.explanation.map((block) => `<article class="explanation"><h3>${escapeHtml(block.heading)}</h3><p>${escapeHtml(block.body)}</p>${block.examples?.length ? `<div class="examples">${block.examples.map((example) => `<div><strong lang="${escapeHtml(course.audioLocale)}">${escapeHtml(example.text)}</strong><span>${escapeHtml(example.en)}</span></div>`).join('')}</div>` : ''}</article>`).join('')}</section>
+      <section class="learn-section"><div class="content-heading"><span class="section-index">01</span><div><p class="eyebrow">LESSON CONTENT</p><h2>Key concepts<span>.</span></h2></div></div><p class="vocabulary-audio-status" data-vocabulary-status role="status">Use the sound buttons to listen to examples.</p>${lesson.explanation.map((block) => `<article class="explanation"><h3>${escapeHtml(block.heading)}</h3><p>${escapeHtml(block.body)}</p>${block.examples?.length ? `<div class="examples">${block.examples.map(exampleMarkup).join('')}</div>` : ''}</article>`).join('')}</section>
       ${lesson.audio ? audioMarkup(lesson) : ''}
       ${exerciseSection(lesson, completed)}
       ${nextLink('lesson', lesson.id)}
@@ -290,9 +297,12 @@ export function initApp(root, getStorage = () => localStorage) {
     courses[0];
   let state = loadProgress(getStorage, course.id);
   let route;
+  let vocabularyAudio;
 
   function render() {
     if (globalThis.speechSynthesis) globalThis.speechSynthesis.cancel();
+    if (vocabularyAudio) vocabularyAudio.pause();
+    vocabularyAudio = null;
     route = findRoute();
     if (route.kind === 'languages') {
       root.innerHTML = languagesPage();
@@ -338,13 +348,30 @@ export function initApp(root, getStorage = () => localStorage) {
 
   function updateSpeechStatus() {
     const button = root.querySelector('[data-speech]');
-    if (!button) return;
-    const status = root.querySelector('[data-speech-status]');
     const voice = courseVoice();
-    button.disabled = !voice;
-    status.textContent = voice
-      ? `Played using a ${course.language} voice on your device. Voice quality may vary.`
-      : `No ${course.language} voice is available on this device, and a recording has not been added yet. Please read the transcript.`;
+    if (button) {
+      const status = root.querySelector('[data-speech-status]');
+      button.disabled = !voice;
+      status.textContent = voice
+        ? `Played using a ${course.language} voice on your device. Voice quality may vary.`
+        : `No ${course.language} voice is available on this device, and a recording has not been added yet. Please read the transcript.`;
+    }
+    const examples = [...root.querySelectorAll('[data-vocabulary-audio]')];
+    let missing = false;
+    for (const example of examples) {
+      const recorded =
+        audioManifest[example.dataset.vocabularyAudio] === example.dataset.vocabularyText;
+      example.disabled = !recorded && !voice;
+      if (!recorded) missing = true;
+    }
+    const vocabularyStatus = root.querySelector('[data-vocabulary-status]');
+    if (vocabularyStatus) {
+      vocabularyStatus.textContent = missing
+        ? voice
+          ? 'Use the sound buttons to listen. Missing recordings use a voice on your device.'
+          : `Some examples have no recording and no ${course.language} voice is available on this device.`
+        : 'Use the sound buttons to listen to AI-generated recordings.';
+    }
   }
 
   root.addEventListener('submit', (event) => {
@@ -380,6 +407,7 @@ export function initApp(root, getStorage = () => localStorage) {
       updateProgress();
     }
     if (event.target.closest('[data-speech]') && route.activity?.audio) {
+      if (vocabularyAudio) vocabularyAudio.pause();
       const voice = courseVoice();
       if (!voice) {
         updateSpeechStatus();
@@ -396,7 +424,52 @@ export function initApp(root, getStorage = () => localStorage) {
       globalThis.speechSynthesis.cancel();
       globalThis.speechSynthesis.speak(utterance);
     }
+    const example = event.target.closest('[data-vocabulary-audio]');
+    if (example && !example.disabled) {
+      const status = root.querySelector('[data-vocabulary-status]');
+      if (vocabularyAudio) vocabularyAudio.pause();
+      globalThis.speechSynthesis?.cancel();
+      for (const player of root.querySelectorAll('audio')) {
+        if (!player.paused) player.pause();
+      }
+      if (audioManifest[example.dataset.vocabularyAudio] === example.dataset.vocabularyText) {
+        vocabularyAudio = new Audio(
+          `${import.meta.env.BASE_URL}audio/${example.dataset.vocabularyAudio}.mp3`,
+        );
+        vocabularyAudio.onerror = () => {
+          status.textContent = 'The recording could not be played. Please try again.';
+        };
+        vocabularyAudio.play().catch(() => {
+          status.textContent = 'The recording could not be played. Please try again.';
+        });
+      } else {
+        const voice = courseVoice();
+        if (!voice) {
+          updateSpeechStatus();
+          return;
+        }
+        const utterance = new SpeechSynthesisUtterance(example.dataset.vocabularyText);
+        utterance.voice = voice;
+        utterance.lang = voice.lang;
+        utterance.rate = 0.88;
+        utterance.onerror = () => {
+          status.textContent = 'Audio could not be played. Please try again.';
+        };
+        globalThis.speechSynthesis.speak(utterance);
+      }
+    }
   });
+
+  root.addEventListener(
+    'play',
+    (event) => {
+      if (event.target.matches('audio')) {
+        if (vocabularyAudio) vocabularyAudio.pause();
+        globalThis.speechSynthesis?.cancel();
+      }
+    },
+    true,
+  );
 
   function selectCourse(id) {
     const selected = courses.find((item) => item.id === id);

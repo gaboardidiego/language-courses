@@ -39,16 +39,20 @@ answer counts as completed even if it is incorrect; you can always retry. Speaki
 activities are self-reported using Continue.
 The site warns if it cannot read or save progress.
 
-## Listening audio
+## Listening and vocabulary audio
 
 Each listening lesson includes a transcript and translation. If generated recordings have not been
-added, the site uses an installed voice in the course language when one is available. Voice
-availability and quality depend on the device; if no suitable voice is installed, the transcript
-remains available.
+added, the site uses an installed voice in the course language when one is available. Lesson
+examples also have sound buttons for words and phrases, using generated recordings or an
+installed voice. Voice availability and quality depend on the device; when neither a recording
+nor a suitable voice is available, the button is disabled.
 
 To generate MP3 recordings with the OpenAI API, use an account with API access and sufficient
-credits. This sends the listening transcripts to OpenAI and may incur charges. The audio is
-AI-generated. To use the key stored in the Linux secret service, run:
+credits. Generation requires an internet connection and sends the listening transcripts and
+lesson examples to OpenAI; it may incur charges for each distinct recording. The audio is
+AI-generated. The first vocabulary generation currently makes hundreds of requests. Generated
+files can be played without an API connection. To use the key stored in the Linux secret service,
+run:
 
 ```sh
 OPENAI_API_KEY="$(secret-tool lookup service ddai account openai)" npm run audio:generate
@@ -56,10 +60,10 @@ OPENAI_API_KEY="$(secret-tool lookup service ddai account openai)" npm run audio
 
 Alternatively set `OPENAI_API_KEY` securely in the environment. Never commit the key. Generated
 files go into `public/audio/`; commit them **and** `src/audio-manifest.json`, then push to rebuild
-the site. To update the audio later, run the same command: existing recordings with unchanged
-transcripts are skipped. Changed or missing recordings are generated; `-- --force` regenerates
-all recordings and incurs additional charges. If a transcript changes, the old recording is not
-used until it is regenerated.
+the site. Identical examples are recorded once per course and reused throughout that course. To
+update the audio later, run the same command: existing recordings with unchanged text are skipped.
+Changed or missing recordings are generated; `-- --force` regenerates all recordings and incurs
+additional charges. If the text changes, the old recording is not used until it is regenerated.
 
 The generator saves each response before updating the recording and manifest, and resumes saved
 responses after an interruption. Only one generator can run at a time. If it reports a leftover
@@ -90,7 +94,8 @@ registry in the course index; the course selector appears when multiple courses 
 and their progress is stored separately. Each course contains units, and each unit has lessons, a
 summary and an exam. Lessons have a stable ID, skill, explanation blocks and exercises; listening
 lessons also include a transcript and English translation. Examples use `text` for the target
-language and `en` for the English translation. Exercises use `choice`,
+language and `en` for the English translation. Include introduced words and phrases as examples
+so learners can listen to them. Exercises use `choice`,
 `boolean`, `text` or `continue`. Graded questions include an answer and an individual explanation;
 `continue` is for self-reported offline practice. Keep IDs stable to preserve saved progress and
 add focused tests when changing the content model.

@@ -134,6 +134,7 @@ export const italianUnit4 = {
           heading: 'A small menu',
           body: 'Il menu means “the menu.” These are prices for one item. Italian prices commonly use a comma between euros and cents: 1,50 € is one euro and fifty cents, not one and a half cents.',
           examples: [
+            { text: 'il menu', en: 'the menu' },
             { text: 'Caffè — 1,50 €', en: 'Espresso — €1.50' },
             { text: 'Cappuccino — 2,00 €', en: 'Cappuccino — €2.00' },
             { text: 'Panino — 4,00 €', en: 'Sandwich — €4.00' },

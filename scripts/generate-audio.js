@@ -2,6 +2,7 @@ import { copyFile, mkdir, readFile, rename, rm, stat, writeFile } from 'node:fs/
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { courses } from '../src/content/index.js';
+import { vocabularyAudioId, vocabularyAudioText } from '../src/vocabulary-audio.js';
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 
@@ -77,25 +78,44 @@ export async function generateAudio({
 
     const listeningLessons = courses.flatMap((course) =>
       course.units.flatMap((unit) =>
-        unit.lessons.filter((lesson) => lesson.audio).map((lesson) => ({ course, lesson })),
+        unit.lessons
+          .filter((lesson) => lesson.audio)
+          .map((lesson) => ({
+            course,
+            audioId: `${course.id}--${lesson.id}`,
+            text: lesson.audio.text,
+          })),
       ),
     );
-    for (const { course, lesson } of listeningLessons) {
-      const audioId = `${course.id}--${lesson.id}`;
+    const vocabulary = new Map();
+    for (const course of courses) {
+      for (const unit of course.units) {
+        for (const lesson of unit.lessons) {
+          for (const block of lesson.explanation ?? []) {
+            for (const example of block.examples ?? []) {
+              const text = vocabularyAudioText(example);
+              const audioId = vocabularyAudioId(course.id, text);
+              if (vocabulary.has(audioId) && vocabulary.get(audioId).text !== text) {
+                throw new Error(`Vocabulary audio ID collision: ${audioId}`);
+              }
+              vocabulary.set(audioId, { course, audioId, text });
+            }
+          }
+        }
+      }
+    }
+    for (const { course, audioId, text } of [...listeningLessons, ...vocabulary.values()]) {
       if (!/^[a-z0-9-]+$/.test(audioId)) throw new Error(`Invalid audio ID: ${audioId}`);
       const file = path.join(audioDirectory, `${audioId}.mp3`);
-      const alreadyCurrent = (await fileExists(file)) && manifest[audioId] === lesson.audio.text;
-      if (
-        alreadyCurrent &&
-        (!force || (recovered?.id === audioId && recovered.text === lesson.audio.text))
-      ) {
+      const alreadyCurrent = (await fileExists(file)) && manifest[audioId] === text;
+      if (alreadyCurrent && (!force || (recovered?.id === audioId && recovered.text === text))) {
         log(`Already up to date: ${audioId}`);
         continue;
       }
       if (!apiKey) {
         throw new Error('Set OPENAI_API_KEY before generating audio. See the README.');
       }
-      await writeFile(pendingPath, JSON.stringify({ id: audioId, text: lesson.audio.text }), {
+      await writeFile(pendingPath, JSON.stringify({ id: audioId, text }), {
         flag: 'wx',
       });
       log(`Generating audio: ${audioId}`);
@@ -108,7 +128,7 @@ export async function generateAudio({
         body: JSON.stringify({
           model: 'gpt-4o-mini-tts',
           voice: 'coral',
-          input: lesson.audio.text,
+          input: text,
           instructions: `Speak clearly and naturally in ${course.language}, at a measured pace for beginners.`,
           response_format: 'mp3',
         }),
@@ -122,7 +142,7 @@ export async function generateAudio({
       if (audio.length === 0) throw new Error(`OpenAI returned empty audio for ${audioId}`);
       await writeFile(stagedTemp, audio);
       await rename(stagedTemp, stagedPath);
-      await finishPending({ id: audioId, text: lesson.audio.text });
+      await finishPending({ id: audioId, text });
     }
     log('Audio is ready. Commit the MP3 files and src/audio-manifest.json to publish it.');
   } finally {

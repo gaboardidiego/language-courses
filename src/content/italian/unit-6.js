@@ -64,6 +64,7 @@ export const italianUnit6 = {
               en: 'Sorry, I can’t. How about five?',
             },
             { text: 'Sì, volentieri. Ci vediamo!', en: 'Yes, gladly. See you!' },
+            { text: 'Va bene.', en: 'That works.' },
           ],
         },
       ],
@@ -353,6 +354,7 @@ export const italianUnit6 = {
           examples: [
             { text: 'Che tempo fa? Piove.', en: 'What is the weather like? It is raining.' },
             { text: 'In inverno fa freddo.', en: 'In winter it is cold.' },
+            { text: 'in estate', en: 'in summer' },
           ],
         },
         {

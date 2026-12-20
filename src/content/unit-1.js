@@ -108,6 +108,7 @@ export const unit1 = {
           examples: [
             { text: 'Unaitwa nani?', en: 'What is your name?' },
             { text: 'Naitwa Amani.', en: 'My name is Amani.' },
+            { text: 'Ninaitwa Amani.', en: 'My name is Amani.' },
           ],
         },
         {
@@ -115,6 +116,8 @@ export const unit1 = {
           body: 'Unatoka wapi? means “Where are you from?” To answer, put the place after Ninatoka, “I come from.” The question words nani and wapi mean “who” and “where.”',
           examples: [
             { text: 'Unatoka wapi?', en: 'Where are you from?' },
+            { text: 'nani', en: 'who' },
+            { text: 'wapi', en: 'where' },
             { text: 'Ninatoka Kenya.', en: 'I come from Kenya.' },
             { text: 'Ninatoka Tanzania.', en: 'I come from Tanzania.' },
           ],

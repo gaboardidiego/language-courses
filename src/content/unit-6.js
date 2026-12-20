@@ -16,6 +16,7 @@ export const unit6 = {
           heading: 'People and present actions',
           body: 'A Swahili verb often includes its subject. For people, the present forms of kusoma (to read or study) are ninasoma (I), unasoma (you, singular), anasoma (he or she), tunasoma (we), mnasoma (you, plural), and wanasoma (they). The -na- marks the present; it can describe an action now or a routine. A separate pronoun is optional.',
           examples: [
+            { text: 'kusoma', en: 'to read / to study' },
             { text: 'Mimi ninasoma Kiswahili.', en: 'I study Swahili.' },
             { text: 'Unasoma Kiswahili?', en: 'Do you study Swahili?' },
             { text: 'Anasoma Kiswahili.', en: 'He or she studies Swahili.' },

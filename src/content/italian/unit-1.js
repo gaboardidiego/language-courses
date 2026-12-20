@@ -34,6 +34,7 @@ export const italianUnit1 = {
           heading: 'Be: essere in the present',
           body: 'Essere means “to be.” Its present forms are irregular: io sono, tu sei, lui/lei è, noi siamo, voi siete, loro sono. Io is “I,” tu is informal singular “you,” lui is “he,” lei is “she,” noi is “we,” voi is plural “you,” and loro is “they.” Polite singular Lei also takes è. The subject pronoun can often be left out when the context makes it clear; sono can mean “I am” or “they are,” so context matters. Write the accent in è.',
           examples: [
+            { text: 'essere', en: 'to be' },
             { text: 'Io sono di Roma.', en: 'I am from Rome.' },
             { text: 'Tu sei di Bari.', en: 'You are from Bari. (informal singular)' },
             { text: 'Lei è di Milano.', en: 'She is from Milan; or You are from Milan. (polite)' },

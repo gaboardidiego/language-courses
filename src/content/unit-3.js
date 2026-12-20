@@ -140,6 +140,8 @@ export const unit3 = {
           heading: 'Read for meaning',
           body: 'Mhudumu is the server. Pia means also or too. Asha asks for food and water; the conversation does not say that she asks for tea.',
           examples: [
+            { text: 'mhudumu', en: 'server' },
+            { text: 'pia', en: 'also / too' },
             { text: 'Habari!', en: 'Hello!' },
             { text: 'Karibu.', en: 'Welcome.' },
             { text: 'Sawa.', en: 'All right.' },

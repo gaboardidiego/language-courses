@@ -17,7 +17,9 @@ export const italianUnit3 = {
           body: 'The days are lunedì, martedì, mercoledì, giovedì, venerdì, sabato and domenica: Monday through Sunday. They are normally written with a lowercase initial. Lunedì can mean “on Monday”; il lunedì means “on Mondays” or “every Monday.”',
           examples: [
             { text: 'lunedì', en: 'Monday / on Monday' },
+            { text: 'martedì', en: 'Tuesday / on Tuesday' },
             { text: 'mercoledì', en: 'Wednesday / on Wednesday' },
+            { text: 'giovedì', en: 'Thursday / on Thursday' },
             { text: 'venerdì', en: 'Friday / on Friday' },
             { text: 'sabato e domenica', en: 'Saturday and Sunday' },
             { text: 'il lunedì', en: 'on Mondays' },
@@ -38,6 +40,12 @@ export const italianUnit3 = {
           heading: 'Everyday actions',
           body: 'The infinitives lavorare, studiare, mangiare, parlare, prendere and dormire mean “to work,” “to study,” “to eat,” “to speak,” “to take” and “to sleep.” Prendere un caffè is a natural way to say “to have a coffee.” A casa means “at home.”',
           examples: [
+            { text: 'lavorare', en: 'to work' },
+            { text: 'studiare', en: 'to study' },
+            { text: 'mangiare', en: 'to eat' },
+            { text: 'parlare', en: 'to speak' },
+            { text: 'prendere', en: 'to take' },
+            { text: 'dormire', en: 'to sleep' },
             { text: 'Lavoro la mattina.', en: 'I work in the morning.' },
             { text: 'Studio a casa.', en: 'I study at home.' },
             { text: 'Mangio alle sette.', en: 'I eat at seven.' },
@@ -49,6 +57,8 @@ export const italianUnit3 = {
           heading: 'In your free time',
           body: 'Nel tempo libero means “in my free time” in these examples. Ascoltare musica means “to listen to music” and leggere un libro means “to read a book.” Learn leggo as a useful whole form of leggere; it does not follow the regular prendere pattern.',
           examples: [
+            { text: 'ascoltare musica', en: 'to listen to music' },
+            { text: 'leggere un libro', en: 'to read a book' },
             { text: 'Nel tempo libero ascolto musica.', en: 'In my free time I listen to music.' },
             { text: 'Nel tempo libero leggo un libro.', en: 'In my free time I read a book.' },
             { text: 'Nel tempo libero studio italiano.', en: 'In my free time I study Italian.' },

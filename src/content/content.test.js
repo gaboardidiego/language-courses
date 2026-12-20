@@ -2,6 +2,7 @@ import { existsSync } from 'node:fs';
 import { describe, expect, it } from 'vitest';
 import audioManifest from '../audio-manifest.json';
 import { courses } from './index.js';
+import { vocabularyAudioId, vocabularyAudioText } from '../vocabulary-audio.js';
 
 describe('course content', () => {
   it.each(courses)(
@@ -70,6 +71,22 @@ describe('course content', () => {
         ),
       ),
     );
+    const vocabulary = new Map();
+    for (const course of courses) {
+      for (const unit of course.units) {
+        for (const lesson of unit.lessons) {
+          for (const block of lesson.explanation) {
+            for (const example of block.examples ?? []) {
+              const text = vocabularyAudioText(example);
+              const id = vocabularyAudioId(course.id, text);
+              expect(vocabulary.has(id) && vocabulary.get(id) !== text).toBe(false);
+              vocabulary.set(id, text);
+              audioIds.add(id);
+            }
+          }
+        }
+      }
+    }
     for (const [id, transcript] of Object.entries(audioManifest)) {
       expect(audioIds.has(id)).toBe(true);
       expect(typeof transcript).toBe('string');

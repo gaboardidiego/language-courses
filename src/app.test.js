@@ -2,6 +2,8 @@ import { expect, it, vi } from 'vitest';
 import { initApp } from './app.js';
 import { course, courses, italianCourse } from './content/index.js';
 import { exerciseKey, storageKey } from './progress.js';
+import audioManifest from './audio-manifest.json';
+import { vocabularyAudioId, vocabularyAudioText } from './vocabulary-audio.js';
 
 it('checks answers, persists progress, and supports offline and listening lessons', () => {
   vi.stubGlobal('scrollTo', vi.fn());
@@ -242,5 +244,106 @@ it('navigates the Italian course and keeps its progress separate', () => {
     expect(speak.mock.calls[0][0].text).toBe(listening.audio.text);
   } finally {
     listening.audio.text = originalTranscript;
+  }
+});
+
+it('offers playback for every lesson example in both courses', () => {
+  vi.stubGlobal('scrollTo', vi.fn());
+  vi.stubGlobal('speechSynthesis', {
+    cancel: vi.fn(),
+    getVoices: () => [{ lang: 'sw-KE' }, { lang: 'it-IT' }],
+    addEventListener: vi.fn(),
+    speak: vi.fn(),
+  });
+  document.body.innerHTML = '<div id="app"></div>';
+  const root = document.querySelector('#app');
+  window.history.replaceState(null, '', `?course=${course.id}#/`);
+  initApp(root);
+  for (const item of [course, italianCourse]) {
+    window.history.replaceState(null, '', `?course=${item.id}#/`);
+    window.dispatchEvent(new PopStateEvent('popstate'));
+    for (const unit of item.units) {
+      for (const lesson of unit.lessons) {
+        window.history.replaceState(null, '', `?course=${item.id}#/lesson/${lesson.id}`);
+        window.dispatchEvent(new Event('hashchange'));
+        const examples = lesson.explanation.flatMap((block) => block.examples ?? []);
+        const buttons = [...root.querySelectorAll('[data-vocabulary-audio]')];
+        expect(buttons).toHaveLength(examples.length);
+        for (const [index, example] of examples.entries()) {
+          expect(buttons[index].dataset.vocabularyText).toBe(vocabularyAudioText(example));
+          expect(buttons[index].disabled).toBe(false);
+        }
+      }
+    }
+  }
+  vi.unstubAllGlobals();
+  vi.stubGlobal('scrollTo', vi.fn());
+}, 15000);
+
+it('plays a saved vocabulary recording and falls back to the matching device voice', async () => {
+  const example = italianCourse.units[0].lessons[0].explanation[0].examples[0];
+  const text = vocabularyAudioText(example);
+  const id = vocabularyAudioId(italianCourse.id, text);
+  const speak = vi.fn();
+  const play = vi.fn().mockResolvedValue(undefined);
+  const pause = vi.fn();
+  let voices = [];
+  const audio = vi.fn(function (src) {
+    this.src = src;
+    this.play = play;
+    this.pause = pause;
+  });
+  vi.stubGlobal('scrollTo', vi.fn());
+  vi.stubGlobal('Audio', audio);
+  vi.stubGlobal('speechSynthesis', {
+    cancel: vi.fn(),
+    getVoices: () => voices,
+    addEventListener: vi.fn(),
+    speak,
+  });
+  vi.stubGlobal(
+    'SpeechSynthesisUtterance',
+    class {
+      constructor(value) {
+        this.text = value;
+      }
+    },
+  );
+  window.history.replaceState(null, '', `?course=${italianCourse.id}#/lesson/it-unit-0-vocabulary`);
+  document.body.innerHTML = '<div id="app"></div>';
+  const root = document.querySelector('#app');
+  try {
+    audioManifest[id] = text;
+    initApp(root);
+    root.querySelector(`[data-vocabulary-audio="${id}"]`).click();
+    expect(audio).toHaveBeenCalledWith(expect.stringContaining(`audio/${id}.mp3`));
+    expect(play).toHaveBeenCalledOnce();
+    expect(speak).not.toHaveBeenCalled();
+
+    play.mockRejectedValueOnce(new Error('Playback failed'));
+    root.querySelector(`[data-vocabulary-audio="${id}"]`).click();
+    await Promise.resolve();
+    expect(root.querySelector('[data-vocabulary-status]').textContent).toContain(
+      'could not be played',
+    );
+
+    voices = [{ lang: 'sw-KE' }, { lang: 'it-IT' }];
+    delete audioManifest[id];
+    window.dispatchEvent(new Event('hashchange'));
+    root.querySelector(`[data-vocabulary-audio="${id}"]`).click();
+    expect(pause).toHaveBeenCalled();
+    expect(speak.mock.calls[0][0].text).toBe(text);
+    expect(speak.mock.calls[0][0].lang).toBe('it-IT');
+
+    globalThis.speechSynthesis.getVoices = () => [];
+    window.dispatchEvent(new Event('hashchange'));
+    expect(root.querySelector(`[data-vocabulary-audio="${id}"]`).disabled).toBe(true);
+    expect(root.querySelector('[data-vocabulary-status]').textContent).toContain(
+      'no Italian voice',
+    );
+  } finally {
+    delete audioManifest[id];
+    vi.unstubAllGlobals();
+    vi.stubGlobal('scrollTo', vi.fn());
   }
 });

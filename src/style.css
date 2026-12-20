@@ -1147,6 +1147,45 @@ h2 {
   padding: 12px 14px;
   background: #f5f8f2;
 }
+.example {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 8px;
+}
+.example-copy {
+  min-width: 0;
+  white-space: pre-line;
+}
+.example-audio {
+  display: grid;
+  flex: none;
+  place-items: center;
+  width: 36px;
+  height: 36px;
+  padding: 7px;
+  border: 1px solid #cadccb;
+  border-radius: 50%;
+  background: #fff;
+  color: #477458;
+  cursor: pointer;
+}
+.example-audio:hover:not(:disabled) {
+  background: #e6efe4;
+}
+.example-audio:disabled {
+  opacity: 0.45;
+  cursor: not-allowed;
+}
+.example-audio svg {
+  width: 18px;
+  height: 18px;
+}
+.vocabulary-audio-status {
+  color: #728c78;
+  font-size: 11px;
+  line-height: 1.6;
+}
 .examples strong,
 .examples span {
   display: block;

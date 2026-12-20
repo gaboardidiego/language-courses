@@ -3,6 +3,7 @@ import os from 'node:os';
 import path from 'node:path';
 import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
 import { generateAudio } from './generate-audio.js';
+import { vocabularyAudioId } from '../src/vocabulary-audio.js';
 
 const courses = [
   {
@@ -60,6 +61,42 @@ describe('audio generation', () => {
     await run({ courses: updatedCourses });
     await run({ courses: updatedCourses });
     expect(fetchSpeech).toHaveBeenCalledTimes(2);
+  });
+
+  it('generates each distinct vocabulary example once per language and reuses it', async () => {
+    const example = { text: 'maharagwe / maharage', en: 'beans' };
+    const withExamples = [
+      {
+        ...courses[0],
+        units: [
+          {
+            lessons: [
+              { id: 'one', explanation: [{ examples: [example, example] }] },
+              { id: 'two', explanation: [{ examples: [example] }] },
+            ],
+          },
+        ],
+      },
+      {
+        id: 'italian',
+        language: 'Italian',
+        units: [{ lessons: [{ explanation: [{ examples: [example] }] }] }],
+      },
+    ];
+    await run({ courses: withExamples });
+    await run({ courses: withExamples, apiKey: undefined });
+    expect(fetchSpeech).toHaveBeenCalledTimes(2);
+    expect(JSON.parse(fetchSpeech.mock.calls[0][1].body).input).toBe('maharagwe, maharage');
+    const manifest = JSON.parse(
+      await readFile(path.join(root, 'src', 'audio-manifest.json'), 'utf8'),
+    );
+    for (const item of withExamples) {
+      const vocabularyId = vocabularyAudioId(item.id, 'maharagwe, maharage');
+      expect(manifest[vocabularyId]).toBe('maharagwe, maharage');
+      expect(
+        await readFile(path.join(root, 'public', 'audio', `${vocabularyId}.mp3`), 'utf8'),
+      ).toBe('recording');
+    }
   });
 
   it('does not retry a request with an unknown outcome', async () => {

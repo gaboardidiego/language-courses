@@ -207,6 +207,7 @@ export const unit0 = {
           body: 'In this recording Hiki ni kiti means “This is a chair,” and Hii ni meza means “This is a table.” Chupa iko mezani means “The bottle is on the table.” You can understand the scene without learning the grammar yet.',
           examples: [
             { text: 'Hiki ni kiti.', en: 'This is a chair.' },
+            { text: 'Hii ni meza.', en: 'This is a table.' },
             { text: 'Chupa iko mezani.', en: 'The bottle is on the table.' },
           ],
         },

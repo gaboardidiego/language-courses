@@ -152,6 +152,8 @@ export const unit2 = {
           heading: 'Follow the people',
           body: 'Mimi ni means “I am” when introducing yourself. Nina kaka mmoja means “I have one brother”; mmoja is the form for one person here. Jina lake ni means “his or her name is,” and anaitwa means “he or she is called.” In this passage, the sentences after Juma refer to Juma; the last sentence refers to Neema.',
           examples: [
+            { text: 'Mimi ni Amina.', en: 'I am Amina.' },
+            { text: 'Nina kaka mmoja.', en: 'I have one brother.' },
             { text: 'Jina lake ni Juma.', en: 'His name is Juma.' },
             { text: 'Rafiki yangu anaitwa Neema.', en: 'My friend is called Neema.' },
           ],

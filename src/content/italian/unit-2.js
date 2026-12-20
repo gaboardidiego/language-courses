@@ -155,6 +155,10 @@ export const italianUnit2 = {
           heading: 'Useful family phrases',
           body: 'Nella mia famiglia siamo in quattro means “there are four of us in my family.” Mia sorella means “my sister.” Mamma and papà are familiar words for mum and dad. È di Sara means “belongs to Sara” or “is Sara’s.” Learn these as useful phrases for now.',
           examples: [
+            {
+              text: 'Nella mia famiglia siamo in quattro.',
+              en: 'There are four of us in my family.',
+            },
             { text: 'mia sorella Sara', en: 'my sister Sara' },
             { text: 'Lo zaino è di Sara.', en: 'The backpack belongs to Sara.' },
           ],
