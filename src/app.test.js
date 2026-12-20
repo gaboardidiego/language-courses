@@ -99,4 +99,32 @@ it('checks answers, persists progress, and supports offline and listening lesson
   expect(root.querySelector('.section-count').textContent).toContain('SWAHILI');
   expect(root.querySelector('.journey-stats').textContent).toContain('3 of');
   courses.pop();
+
+  for (const addedUnit of course.units.filter((item) => ['unit-6', 'unit-7'].includes(item.id))) {
+    for (const addedLesson of addedUnit.lessons) {
+      window.location.hash = `#/lesson/${addedLesson.id}`;
+      window.dispatchEvent(new Event('hashchange'));
+      expect(root.querySelector('.detail-heading h1').textContent).toContain(addedLesson.title);
+      if (addedLesson.audio) {
+        expect(root.querySelector('.transcript').textContent).toContain(addedLesson.audio.text);
+        expect(root.querySelector('[data-speech]')).not.toBeNull();
+      }
+    }
+    window.location.hash = `#/summary/${addedUnit.id}`;
+    window.dispatchEvent(new Event('hashchange'));
+    expect(root.textContent).toContain(addedUnit.summary.title);
+    window.location.hash = `#/exam/${addedUnit.id}`;
+    window.dispatchEvent(new Event('hashchange'));
+    expect(root.textContent).toContain(addedUnit.exam.title);
+  }
+
+  window.location.hash = '#/lesson/unit-7-numbers-vocabulary';
+  window.dispatchEvent(new Event('hashchange'));
+  const price = root.querySelector('[data-exercise="unit-7-number-2500"]');
+  price.querySelector('input').value = '2500';
+  price.dispatchEvent(new Event('submit', { bubbles: true, cancelable: true }));
+  expect(price.querySelector('.feedback').textContent).toContain('Nicely done');
+  expect(JSON.parse(localStorage.getItem(storageKey(course.id))).completed).toContain(
+    exerciseKey('unit-7-numbers-vocabulary', 'unit-7-number-2500'),
+  );
 });

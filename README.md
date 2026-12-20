@@ -1,9 +1,15 @@
 # Lugha
 
-A static, mobile-friendly language-learning site. Swahili A1.1 contains 25 original lessons,
-with vocabulary, reading, listening, offline speaking and writing practice, six summaries and
-six check-ins. A1.1 is the first part of this course's A1, not a separate official CEFR level;
+A static, mobile-friendly language-learning site. Swahili A1.1 contains 34 original lessons,
+with vocabulary, reading, listening, offline speaking and writing practice, eight summaries and
+eight check-ins. A1.1 is the first part of this course's A1, not a separate official CEFR level;
 the rest of A1 and A2–C1 are not yet available.
+
+The course introduces pronunciation, greetings, personal information, family, food, routines,
+dates, directions, shopping, numbers and whole-hour times. It also introduces present-tense
+statements and negatives for people, and phrases for asking someone to repeat slowly. These
+topics are a practical first-stage syllabus, not a guarantee of complete A1 proficiency.
+Independent conversation, further grammar and broader vocabulary need continued study and practice.
 
 ## Run and check locally
 
