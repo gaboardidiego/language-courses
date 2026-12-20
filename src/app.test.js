@@ -35,6 +35,12 @@ it('checks answers, persists progress, and supports offline and listening lesson
 
   window.location.hash = '#/';
   window.dispatchEvent(new Event('hashchange'));
+  expect(root.querySelector('.hero h1').textContent).toContain(`Learn ${course.language}`);
+  expect(root.querySelector('.journey-stats').textContent).toContain(
+    `${course.units.reduce((count, item) => count + item.lessons.length, 0)} lessons`,
+  );
+  expect(root.querySelector('.page-intro').textContent).not.toContain('Karibu');
+  expect(root.querySelector('.hero').textContent).not.toContain('Habari');
   window.location.hash = `#/lesson/${lesson.id}`;
   window.dispatchEvent(new Event('hashchange'));
   form = root.querySelector('form[data-exercise]');
