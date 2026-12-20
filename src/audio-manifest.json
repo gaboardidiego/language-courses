@@ -1,17 +1,1016 @@
 {
-  "swahili-a1-1--unit-0-everyday-words-listening": "Hii ni shule. Hiki ni kiti. Kiti kiko hapa. Hii ni meza. Hii ni chupa. Chupa iko mezani. Haya ni maji safi.",
-  "swahili-a1-1--unit-1-first-conversation-listening": "Asha: Habari?\nBaraka: Nzuri, asante. Habari yako?\nAsha: Nzuri, asante. Naitwa Asha. Unaitwa nani?\nBaraka: Naitwa Baraka. Unatoka wapi?\nAsha: Ninatoka Kenya. Na wewe?\nBaraka: Ninatoka Uganda.\nAsha: Kwaheri, Baraka!\nBaraka: Kwaheri, Asha!",
-  "swahili-a1-1--unit-2-listening": "Asha: Habari, Musa. Unaishi wapi?\nMusa: Ninaishi Mwanza. Unaishi wapi, Asha?\nAsha: Ninaishi Tanga.\nMusa: Una miaka mingapi?\nAsha: Nina miaka kumi na tisa. Wewe je?\nMusa: Nina miaka kumi na sita.\nAsha: Huyu ni nani?\nMusa: Huyu ni dada yangu, Rehema. Anaishi Mwanza.",
-  "swahili-a1-1--unit-3-listening-to-an-order": "Mhudumu: Karibu. Mteja: Asante. Nina kiu. Naomba chai, tafadhali. Mhudumu: Sawa. Unataka chakula? Mteja: Ndiyo, naomba mkate. Mhudumu: Sawa. Mteja: Asante.",
-  "swahili-a1-1--unit-4-listening-jumas-plans": "Habari! Mimi ni Juma. Leo ni Ijumaa. Jana, Alhamisi, nilisoma Kiswahili. Leo asubuhi ninakunywa chai. Leo mchana nitafanya kazi. Kesho, Jumamosi, nitapumzika nyumbani. Jumapili asubuhi nitasoma Kiswahili.",
-  "swahili-a1-1--unit-5-listening-town-and-shop": "Rehema: Samahani, kituo cha basi kiko wapi? Musa: Kiko karibu na benki. Nenda moja kwa moja, kisha geuka kulia. Rehema: Asante. Rehema: Ndizi moja ni bei gani? Muuzaji: Ni shilingi tano. Rehema: Sawa, naomba ndizi moja, tafadhali. Muuzaji: Sawa. Rehema: Asante.",
-  "swahili-a1-1--unit-6-listening-repair": "Juma: Unasoma Kiswahili? Asha: Samahani, sielewi. Tafadhali, sema tena polepole. Juma: Unasoma Kiswahili? Asha: Ndiyo, ninasoma Kiswahili. Na wewe? Juma: Ndiyo, ninasoma Kiswahili.",
-  "swahili-a1-1--unit-7-listening-market-meeting": "Asha: Habari! Mkate ni bei gani? Muuzaji: Ni shilingi elfu mbili. Asha: Naomba mkate, tafadhali. Muuzaji: Sawa. Asha: Asante. Juma: Tutaonana kesho saa tatu asubuhi. Asha: Sawa, kwaheri!",
-  "italian-a1-1--it-unit-0-listening": "Buongiorno. Mi scusi. Buongiorno. Non capisco. Più lentamente, per favore. Sì. Grazie. Prego. Arrivederci. Arrivederci.",
-  "italian-a1-1--it-unit-1-listening": "Sara: Ciao, mi chiamo Sara. Sono di Napoli. Sono italiana e parlo italiano. E tu? Hugo: Ciao, mi chiamo Hugo. Sono di Parigi. Sono francese e parlo francese. Sara: Parli italiano? Hugo: Sì, parlo italiano.",
-  "italian-a1-1--it-unit-2-listening": "Ciao, sono Giulia. Ho sedici anni. Mio fratello Paolo ha diciotto anni. Paolo ha due zaini neri. Io ho tre libri blu. Ecco gli zaini e i libri!",
-  "italian-a1-1--it-unit-3-routines-listening": "Anna: Che ore sono? Marco: Sono le sette. Anna: Lavori martedì? Marco: Sì, lavoro. Alle sette e mezza prendo un caffè. La sera non studio a casa. Nel tempo libero ascolto musica.",
-  "italian-a1-1--it-unit-4-listening": "Cliente: Buongiorno! Vorrei un cappuccino e due cornetti, per favore. Cameriere: Altro da bere? Cliente: Un’acqua, per favore. Cameriere: Naturale o frizzante? Cliente: Naturale, grazie. Cameriere: Bene. Cliente: Il conto, per favore. Cameriere: Ecco, sei euro. Cliente: Grazie!",
-  "italian-a1-1--it-unit-5-listening": "Scusi, dov'è la stazione? Sì, certo. Vada sempre dritto, poi giri a destra. La stazione è vicino alla farmacia. Alla stazione ci sono due fermate dell'autobus. Grazie mille! Prego!",
-  "italian-a1-1--it-unit-6-plans-listening": "Ciao, Luca! Oggi è sabato otto maggio. Che tempo fa? C’è il sole. Andiamo al parco oggi alle sedici? Mi dispiace, alle sedici non posso. E alle diciassette? Sì, va bene. Ci vediamo al parco alle diciassette."
+  "swahili-a1-1--unit-0-everyday-words-listening": {
+    "text": "Hii ni shule. Hiki ni kiti. Kiti kiko hapa. Hii ni meza. Hii ni chupa. Chupa iko mezani. Haya ni maji safi.",
+    "segments": [
+      {
+        "voice": "coral",
+        "text": "Hii ni shule. Hiki ni kiti. Kiti kiko hapa. Hii ni meza. Hii ni chupa. Chupa iko mezani. Haya ni maji safi."
+      }
+    ]
+  },
+  "swahili-a1-1--unit-1-first-conversation-listening": {
+    "text": "Asha: Habari?\nBaraka: Nzuri, asante. Habari yako?\nAsha: Nzuri, asante. Naitwa Asha. Unaitwa nani?\nBaraka: Naitwa Baraka. Unatoka wapi?\nAsha: Ninatoka Kenya. Na wewe?\nBaraka: Ninatoka Uganda.\nAsha: Kwaheri, Baraka!\nBaraka: Kwaheri, Asha!",
+    "segments": [
+      {
+        "speaker": "Asha",
+        "voice": "coral",
+        "text": "Habari?"
+      },
+      {
+        "speaker": "Baraka",
+        "voice": "onyx",
+        "text": "Nzuri, asante. Habari yako?"
+      },
+      {
+        "speaker": "Asha",
+        "voice": "coral",
+        "text": "Nzuri, asante. Naitwa Asha. Unaitwa nani?"
+      },
+      {
+        "speaker": "Baraka",
+        "voice": "onyx",
+        "text": "Naitwa Baraka. Unatoka wapi?"
+      },
+      {
+        "speaker": "Asha",
+        "voice": "coral",
+        "text": "Ninatoka Kenya. Na wewe?"
+      },
+      {
+        "speaker": "Baraka",
+        "voice": "onyx",
+        "text": "Ninatoka Uganda."
+      },
+      {
+        "speaker": "Asha",
+        "voice": "coral",
+        "text": "Kwaheri, Baraka!"
+      },
+      {
+        "speaker": "Baraka",
+        "voice": "onyx",
+        "text": "Kwaheri, Asha!"
+      }
+    ]
+  },
+  "swahili-a1-1--unit-2-listening": {
+    "text": "Asha: Habari, Musa. Unaishi wapi?\nMusa: Ninaishi Mwanza. Unaishi wapi, Asha?\nAsha: Ninaishi Tanga.\nMusa: Una miaka mingapi?\nAsha: Nina miaka kumi na tisa. Wewe je?\nMusa: Nina miaka kumi na sita.\nAsha: Huyu ni nani?\nMusa: Huyu ni dada yangu, Rehema. Anaishi Mwanza.",
+    "segments": [
+      {
+        "speaker": "Asha",
+        "voice": "coral",
+        "text": "Habari, Musa. Unaishi wapi?"
+      },
+      {
+        "speaker": "Musa",
+        "voice": "onyx",
+        "text": "Ninaishi Mwanza. Unaishi wapi, Asha?"
+      },
+      {
+        "speaker": "Asha",
+        "voice": "coral",
+        "text": "Ninaishi Tanga."
+      },
+      {
+        "speaker": "Musa",
+        "voice": "onyx",
+        "text": "Una miaka mingapi?"
+      },
+      {
+        "speaker": "Asha",
+        "voice": "coral",
+        "text": "Nina miaka kumi na tisa. Wewe je?"
+      },
+      {
+        "speaker": "Musa",
+        "voice": "onyx",
+        "text": "Nina miaka kumi na sita."
+      },
+      {
+        "speaker": "Asha",
+        "voice": "coral",
+        "text": "Huyu ni nani?"
+      },
+      {
+        "speaker": "Musa",
+        "voice": "onyx",
+        "text": "Huyu ni dada yangu, Rehema. Anaishi Mwanza."
+      }
+    ]
+  },
+  "swahili-a1-1--unit-3-listening-to-an-order": {
+    "text": "Mhudumu: Karibu. Mteja: Asante. Nina kiu. Naomba chai, tafadhali. Mhudumu: Sawa. Unataka chakula? Mteja: Ndiyo, naomba mkate. Mhudumu: Sawa. Mteja: Asante.",
+    "segments": [
+      {
+        "speaker": "Mhudumu",
+        "voice": "onyx",
+        "text": "Karibu."
+      },
+      {
+        "speaker": "Mteja",
+        "voice": "coral",
+        "text": "Asante. Nina kiu. Naomba chai, tafadhali."
+      },
+      {
+        "speaker": "Mhudumu",
+        "voice": "onyx",
+        "text": "Sawa. Unataka chakula?"
+      },
+      {
+        "speaker": "Mteja",
+        "voice": "coral",
+        "text": "Ndiyo, naomba mkate."
+      },
+      {
+        "speaker": "Mhudumu",
+        "voice": "onyx",
+        "text": "Sawa."
+      },
+      {
+        "speaker": "Mteja",
+        "voice": "coral",
+        "text": "Asante."
+      }
+    ]
+  },
+  "swahili-a1-1--unit-4-listening-jumas-plans": {
+    "text": "Habari! Mimi ni Juma. Leo ni Ijumaa. Jana, Alhamisi, nilisoma Kiswahili. Leo asubuhi ninakunywa chai. Leo mchana nitafanya kazi. Kesho, Jumamosi, nitapumzika nyumbani. Jumapili asubuhi nitasoma Kiswahili.",
+    "segments": [
+      {
+        "voice": "onyx",
+        "text": "Habari! Mimi ni Juma. Leo ni Ijumaa. Jana, Alhamisi, nilisoma Kiswahili. Leo asubuhi ninakunywa chai. Leo mchana nitafanya kazi. Kesho, Jumamosi, nitapumzika nyumbani. Jumapili asubuhi nitasoma Kiswahili."
+      }
+    ]
+  },
+  "swahili-a1-1--unit-5-listening-town-and-shop": {
+    "text": "Rehema: Samahani, kituo cha basi kiko wapi? Musa: Kiko karibu na benki. Nenda moja kwa moja, kisha geuka kulia. Rehema: Asante. Rehema: Ndizi moja ni bei gani? Muuzaji: Ni shilingi tano. Rehema: Sawa, naomba ndizi moja, tafadhali. Muuzaji: Sawa. Rehema: Asante.",
+    "segments": [
+      {
+        "speaker": "Rehema",
+        "voice": "coral",
+        "text": "Samahani, kituo cha basi kiko wapi?"
+      },
+      {
+        "speaker": "Musa",
+        "voice": "onyx",
+        "text": "Kiko karibu na benki. Nenda moja kwa moja, kisha geuka kulia."
+      },
+      {
+        "speaker": "Rehema",
+        "voice": "coral",
+        "text": "Asante."
+      },
+      {
+        "speaker": "Rehema",
+        "voice": "coral",
+        "text": "Ndizi moja ni bei gani?"
+      },
+      {
+        "speaker": "Muuzaji",
+        "voice": "ash",
+        "text": "Ni shilingi tano."
+      },
+      {
+        "speaker": "Rehema",
+        "voice": "coral",
+        "text": "Sawa, naomba ndizi moja, tafadhali."
+      },
+      {
+        "speaker": "Muuzaji",
+        "voice": "ash",
+        "text": "Sawa."
+      },
+      {
+        "speaker": "Rehema",
+        "voice": "coral",
+        "text": "Asante."
+      }
+    ]
+  },
+  "swahili-a1-1--unit-6-listening-repair": {
+    "text": "Juma: Unasoma Kiswahili? Asha: Samahani, sielewi. Tafadhali, sema tena polepole. Juma: Unasoma Kiswahili? Asha: Ndiyo, ninasoma Kiswahili. Na wewe? Juma: Ndiyo, ninasoma Kiswahili.",
+    "segments": [
+      {
+        "speaker": "Juma",
+        "voice": "onyx",
+        "text": "Unasoma Kiswahili?"
+      },
+      {
+        "speaker": "Asha",
+        "voice": "coral",
+        "text": "Samahani, sielewi. Tafadhali, sema tena polepole."
+      },
+      {
+        "speaker": "Juma",
+        "voice": "onyx",
+        "text": "Unasoma Kiswahili?"
+      },
+      {
+        "speaker": "Asha",
+        "voice": "coral",
+        "text": "Ndiyo, ninasoma Kiswahili. Na wewe?"
+      },
+      {
+        "speaker": "Juma",
+        "voice": "onyx",
+        "text": "Ndiyo, ninasoma Kiswahili."
+      }
+    ]
+  },
+  "swahili-a1-1--unit-7-listening-market-meeting": {
+    "text": "Asha: Habari! Mkate ni bei gani? Muuzaji: Ni shilingi elfu mbili. Asha: Naomba mkate, tafadhali. Muuzaji: Sawa. Asha: Asante. Juma: Tutaonana kesho saa tatu asubuhi. Asha: Sawa, kwaheri!",
+    "segments": [
+      {
+        "speaker": "Asha",
+        "voice": "coral",
+        "text": "Habari! Mkate ni bei gani?"
+      },
+      {
+        "speaker": "Muuzaji",
+        "voice": "ash",
+        "text": "Ni shilingi elfu mbili."
+      },
+      {
+        "speaker": "Asha",
+        "voice": "coral",
+        "text": "Naomba mkate, tafadhali."
+      },
+      {
+        "speaker": "Muuzaji",
+        "voice": "ash",
+        "text": "Sawa."
+      },
+      {
+        "speaker": "Asha",
+        "voice": "coral",
+        "text": "Asante."
+      },
+      {
+        "speaker": "Juma",
+        "voice": "onyx",
+        "text": "Tutaonana kesho saa tatu asubuhi."
+      },
+      {
+        "speaker": "Asha",
+        "voice": "coral",
+        "text": "Sawa, kwaheri!"
+      }
+    ]
+  },
+  "italian-a1-1--it-unit-0-listening": {
+    "text": "Buongiorno. Mi scusi. Buongiorno. Non capisco. Più lentamente, per favore. Sì. Grazie. Prego. Arrivederci. Arrivederci.",
+    "segments": [
+      {
+        "voice": "coral",
+        "text": "Buongiorno. Mi scusi."
+      },
+      {
+        "voice": "onyx",
+        "text": "Buongiorno."
+      },
+      {
+        "voice": "coral",
+        "text": "Non capisco. Più lentamente, per favore."
+      },
+      {
+        "voice": "onyx",
+        "text": "Sì."
+      },
+      {
+        "voice": "coral",
+        "text": "Grazie."
+      },
+      {
+        "voice": "onyx",
+        "text": "Prego."
+      },
+      {
+        "voice": "coral",
+        "text": "Arrivederci."
+      },
+      {
+        "voice": "onyx",
+        "text": "Arrivederci."
+      }
+    ]
+  },
+  "italian-a1-1--it-unit-1-listening": {
+    "text": "Sara: Ciao, mi chiamo Sara. Sono di Napoli. Sono italiana e parlo italiano. E tu? Hugo: Ciao, mi chiamo Hugo. Sono di Parigi. Sono francese e parlo francese. Sara: Parli italiano? Hugo: Sì, parlo italiano.",
+    "segments": [
+      {
+        "speaker": "Sara",
+        "voice": "coral",
+        "text": "Ciao, mi chiamo Sara. Sono di Napoli. Sono italiana e parlo italiano. E tu?"
+      },
+      {
+        "speaker": "Hugo",
+        "voice": "onyx",
+        "text": "Ciao, mi chiamo Hugo. Sono di Parigi. Sono francese e parlo francese."
+      },
+      {
+        "speaker": "Sara",
+        "voice": "coral",
+        "text": "Parli italiano?"
+      },
+      {
+        "speaker": "Hugo",
+        "voice": "onyx",
+        "text": "Sì, parlo italiano."
+      }
+    ]
+  },
+  "italian-a1-1--it-unit-2-listening": {
+    "text": "Ciao, sono Giulia. Ho sedici anni. Mio fratello Paolo ha diciotto anni. Paolo ha due zaini neri. Io ho tre libri blu. Ecco gli zaini e i libri!",
+    "segments": [
+      {
+        "voice": "coral",
+        "text": "Ciao, sono Giulia. Ho sedici anni. Mio fratello Paolo ha diciotto anni. Paolo ha due zaini neri. Io ho tre libri blu. Ecco gli zaini e i libri!"
+      }
+    ]
+  },
+  "italian-a1-1--it-unit-3-routines-listening": {
+    "text": "Anna: Che ore sono? Marco: Sono le sette. Anna: Lavori martedì? Marco: Sì, lavoro. Alle sette e mezza prendo un caffè. La sera non studio a casa. Nel tempo libero ascolto musica.",
+    "segments": [
+      {
+        "speaker": "Anna",
+        "voice": "coral",
+        "text": "Che ore sono?"
+      },
+      {
+        "speaker": "Marco",
+        "voice": "onyx",
+        "text": "Sono le sette."
+      },
+      {
+        "speaker": "Anna",
+        "voice": "coral",
+        "text": "Lavori martedì?"
+      },
+      {
+        "speaker": "Marco",
+        "voice": "onyx",
+        "text": "Sì, lavoro. Alle sette e mezza prendo un caffè. La sera non studio a casa. Nel tempo libero ascolto musica."
+      }
+    ]
+  },
+  "italian-a1-1--it-unit-4-listening": {
+    "text": "Cliente: Buongiorno! Vorrei un cappuccino e due cornetti, per favore. Cameriere: Altro da bere? Cliente: Un’acqua, per favore. Cameriere: Naturale o frizzante? Cliente: Naturale, grazie. Cameriere: Bene. Cliente: Il conto, per favore. Cameriere: Ecco, sei euro. Cliente: Grazie!",
+    "segments": [
+      {
+        "speaker": "Cliente",
+        "voice": "coral",
+        "text": "Buongiorno! Vorrei un cappuccino e due cornetti, per favore."
+      },
+      {
+        "speaker": "Cameriere",
+        "voice": "onyx",
+        "text": "Altro da bere?"
+      },
+      {
+        "speaker": "Cliente",
+        "voice": "coral",
+        "text": "Un’acqua, per favore."
+      },
+      {
+        "speaker": "Cameriere",
+        "voice": "onyx",
+        "text": "Naturale o frizzante?"
+      },
+      {
+        "speaker": "Cliente",
+        "voice": "coral",
+        "text": "Naturale, grazie."
+      },
+      {
+        "speaker": "Cameriere",
+        "voice": "onyx",
+        "text": "Bene."
+      },
+      {
+        "speaker": "Cliente",
+        "voice": "coral",
+        "text": "Il conto, per favore."
+      },
+      {
+        "speaker": "Cameriere",
+        "voice": "onyx",
+        "text": "Ecco, sei euro."
+      },
+      {
+        "speaker": "Cliente",
+        "voice": "coral",
+        "text": "Grazie!"
+      }
+    ]
+  },
+  "italian-a1-1--it-unit-5-listening": {
+    "text": "Scusi, dov'è la stazione? Sì, certo. Vada sempre dritto, poi giri a destra. La stazione è vicino alla farmacia. Alla stazione ci sono due fermate dell'autobus. Grazie mille! Prego!",
+    "segments": [
+      {
+        "voice": "coral",
+        "text": "Scusi, dov'è la stazione?"
+      },
+      {
+        "voice": "onyx",
+        "text": "Sì, certo. Vada sempre dritto, poi giri a destra. La stazione è vicino alla farmacia. Alla stazione ci sono due fermate dell'autobus."
+      },
+      {
+        "voice": "coral",
+        "text": "Grazie mille!"
+      },
+      {
+        "voice": "onyx",
+        "text": "Prego!"
+      }
+    ]
+  },
+  "italian-a1-1--it-unit-6-plans-listening": {
+    "text": "Ciao, Luca! Oggi è sabato otto maggio. Che tempo fa? C’è il sole. Andiamo al parco oggi alle sedici? Mi dispiace, alle sedici non posso. E alle diciassette? Sì, va bene. Ci vediamo al parco alle diciassette.",
+    "segments": [
+      {
+        "voice": "coral",
+        "text": "Ciao, Luca! Oggi è sabato otto maggio. Che tempo fa?"
+      },
+      {
+        "voice": "onyx",
+        "text": "C’è il sole."
+      },
+      {
+        "voice": "coral",
+        "text": "Andiamo al parco oggi alle sedici?"
+      },
+      {
+        "voice": "onyx",
+        "text": "Mi dispiace, alle sedici non posso."
+      },
+      {
+        "voice": "coral",
+        "text": "E alle diciassette?"
+      },
+      {
+        "voice": "onyx",
+        "text": "Sì, va bene. Ci vediamo al parco alle diciassette."
+      }
+    ]
+  },
+  "swahili-a1-1--vocabulary-3db1b3d1": "baba",
+  "swahili-a1-1--vocabulary-7e164df2": "meza",
+  "swahili-a1-1--vocabulary-e7fbf4fa": "kiti",
+  "swahili-a1-1--vocabulary-12467974": "moto",
+  "swahili-a1-1--vocabulary-b4a4d9e5": "kuku",
+  "swahili-a1-1--vocabulary-cbfbc8e6": "kitu",
+  "swahili-a1-1--vocabulary-7d598b3b": "sema",
+  "swahili-a1-1--vocabulary-f76122bd": "soma",
+  "swahili-a1-1--vocabulary-2fe2e02f": "kitabu",
+  "swahili-a1-1--vocabulary-a927e80c": "safi",
+  "swahili-a1-1--vocabulary-1bb3eda6": "shule",
+  "swahili-a1-1--vocabulary-52c37286": "chupa",
+  "swahili-a1-1--vocabulary-9bf73305": "taa",
+  "swahili-a1-1--vocabulary-0c122ac4": "Hiki ni kiti.",
+  "swahili-a1-1--vocabulary-6f8b3305": "Hii ni meza.",
+  "swahili-a1-1--vocabulary-a5706107": "Chupa iko mezani.",
+  "swahili-a1-1--vocabulary-58f49005": "Haya ni maji safi.",
+  "swahili-a1-1--vocabulary-346d95a3": "Habari?",
+  "swahili-a1-1--vocabulary-88ad6335": "Nzuri, asante.",
+  "swahili-a1-1--vocabulary-cfac5757": "Habari za asubuhi?",
+  "swahili-a1-1--vocabulary-20ccc125": "Nzuri.",
+  "swahili-a1-1--vocabulary-bf9c327c": "Shikamoo.",
+  "swahili-a1-1--vocabulary-0ecea80a": "Marahaba.",
+  "swahili-a1-1--vocabulary-ded7acb1": "Samahani.",
+  "swahili-a1-1--vocabulary-bd4521e5": "Tafadhali.",
+  "swahili-a1-1--vocabulary-8a0f3a94": "Asante sana.",
+  "swahili-a1-1--vocabulary-ef4b4315": "Karibu.",
+  "swahili-a1-1--vocabulary-b4b2bf3a": "Kwaheri.",
+  "swahili-a1-1--vocabulary-b9d9dde1": "Unaitwa nani?",
+  "swahili-a1-1--vocabulary-f9f62b11": "Naitwa Amani.",
+  "swahili-a1-1--vocabulary-12964de6": "Ninaitwa Amani.",
+  "swahili-a1-1--vocabulary-360a63e8": "Unatoka wapi?",
+  "swahili-a1-1--vocabulary-b13c3529": "nani",
+  "swahili-a1-1--vocabulary-a9f49502": "wapi",
+  "swahili-a1-1--vocabulary-fa454736": "Ninatoka Kenya.",
+  "swahili-a1-1--vocabulary-df833340": "Ninatoka Tanzania.",
+  "swahili-a1-1--vocabulary-5963d8ad": "Rehema: Habari za asubuhi?\nAmani: Nzuri, asante. Habari yako?\nRehema: Nzuri, asante. Unaitwa nani?\nAmani: Naitwa Amani. Unaitwa nani?\nRehema: Naitwa Rehema. Unatoka wapi?\nAmani: Ninatoka Kenya. Unatoka wapi?\nRehema: Ninatoka Tanzania.\nAmani: Kwaheri!\nRehema: Kwaheri!",
+  "swahili-a1-1--vocabulary-2ce2ea9a": "Naitwa Asha.",
+  "swahili-a1-1--vocabulary-86af4b92": "Ninatoka Uganda.",
+  "swahili-a1-1--vocabulary-22d9573d": "Na wewe?",
+  "swahili-a1-1--vocabulary-a7b2aac3": "Kwaheri!",
+  "swahili-a1-1--vocabulary-edc73d11": "Habari? Nzuri, asante.",
+  "swahili-a1-1--vocabulary-c62e8856": "Asante sana. Karibu.",
+  "swahili-a1-1--vocabulary-f24506eb": "Unaitwa nani? Naitwa Amani.",
+  "swahili-a1-1--vocabulary-e52d7ae9": "Unatoka wapi? Ninatoka Kenya.",
+  "swahili-a1-1--vocabulary-c6c0f1ad": "Shikamoo. Marahaba.",
+  "swahili-a1-1--vocabulary-1b756e11": "sufuri, moja, mbili",
+  "swahili-a1-1--vocabulary-164f88c4": "nane, tisa, kumi",
+  "swahili-a1-1--vocabulary-04a47be7": "kumi na nne",
+  "swahili-a1-1--vocabulary-9079c3ca": "ishirini",
+  "swahili-a1-1--vocabulary-7f802ab5": "mama yangu",
+  "swahili-a1-1--vocabulary-6b175481": "kaka yangu",
+  "swahili-a1-1--vocabulary-bee43039": "dada yangu",
+  "swahili-a1-1--vocabulary-76e2d975": "rafiki yangu",
+  "swahili-a1-1--vocabulary-1a845184": "Una miaka mingapi?",
+  "swahili-a1-1--vocabulary-ebf6520a": "Nina miaka kumi na saba.",
+  "swahili-a1-1--vocabulary-327ea8ab": "Ana miaka ishirini.",
+  "swahili-a1-1--vocabulary-05a56bab": "miaka miwili",
+  "swahili-a1-1--vocabulary-c2b36c40": "miaka minane",
+  "swahili-a1-1--vocabulary-fe850fa1": "miaka kumi na minane",
+  "swahili-a1-1--vocabulary-6972f2da": "mwaka mmoja",
+  "swahili-a1-1--vocabulary-ae34356e": "Unaishi wapi?",
+  "swahili-a1-1--vocabulary-c3a25ec9": "Ninaishi Tanga.",
+  "swahili-a1-1--vocabulary-981e5632": "Anaishi Dodoma.",
+  "swahili-a1-1--vocabulary-ca0649a9": "Habari! Mimi ni Amina. Nina miaka kumi na saba. Ninaishi Arusha. Nina kaka mmoja. Jina lake ni Juma. Ana miaka ishirini na anaishi Dodoma. Rafiki yangu anaitwa Neema. Anaishi Arusha.",
+  "swahili-a1-1--vocabulary-94d1dff4": "Mimi ni Amina.",
+  "swahili-a1-1--vocabulary-21adac35": "Nina kaka mmoja.",
+  "swahili-a1-1--vocabulary-3b0cbdaa": "Jina lake ni Juma.",
+  "swahili-a1-1--vocabulary-1d1e5d6a": "Rafiki yangu anaitwa Neema.",
+  "swahili-a1-1--vocabulary-586ab5f4": "Ninaishi Arusha.",
+  "swahili-a1-1--vocabulary-fffeffc5": "Ana miaka ishirini na anaishi Dodoma.",
+  "swahili-a1-1--vocabulary-6768891c": "Unaishi wapi? Ninaishi Tanga.",
+  "swahili-a1-1--vocabulary-789aacdd": "Una miaka mingapi? Nina miaka kumi na tisa.",
+  "swahili-a1-1--vocabulary-19606338": "Huyu ni nani?",
+  "swahili-a1-1--vocabulary-648d008b": "Huyu ni dada yangu.",
+  "swahili-a1-1--vocabulary-e372d071": "Mimi ni Hamisi. Nina miaka kumi na saba. Ninaishi Morogoro.",
+  "swahili-a1-1--vocabulary-1683cd18": "Mimi ni Saida. Nina miaka kumi na minane. Ninaishi Tanga.",
+  "swahili-a1-1--vocabulary-103c7b7f": "Nina dada mmoja. Dada yangu anaitwa Saida. Ana miaka kumi na tisa. Anaishi Tanga.",
+  "swahili-a1-1--vocabulary-44d442a2": "Una miaka mingapi? Nina miaka ishirini.",
+  "swahili-a1-1--vocabulary-d9384553": "Unaishi wapi? Ninaishi Arusha.",
+  "swahili-a1-1--vocabulary-b394d6ce": "chakula",
+  "swahili-a1-1--vocabulary-700f9ab3": "mkate",
+  "swahili-a1-1--vocabulary-a2262536": "wali",
+  "swahili-a1-1--vocabulary-77e4307a": "maharagwe, maharage",
+  "swahili-a1-1--vocabulary-af764e17": "samaki",
+  "swahili-a1-1--vocabulary-74f0f643": "ndizi",
+  "swahili-a1-1--vocabulary-c98e6f7e": "maji",
+  "swahili-a1-1--vocabulary-ad4c0afc": "chai",
+  "swahili-a1-1--vocabulary-76df908e": "kahawa",
+  "swahili-a1-1--vocabulary-e999574e": "maziwa",
+  "swahili-a1-1--vocabulary-25ce1dc0": "sukari",
+  "swahili-a1-1--vocabulary-2498054d": "Nina njaa.",
+  "swahili-a1-1--vocabulary-0e189b9c": "Nina kiu.",
+  "swahili-a1-1--vocabulary-6429af3c": "Naomba maji, tafadhali.",
+  "swahili-a1-1--vocabulary-3b6d227a": "Naomba chai na maziwa, tafadhali.",
+  "swahili-a1-1--vocabulary-85d0c20d": "Naomba chai bila sukari, tafadhali.",
+  "swahili-a1-1--vocabulary-9cb23e3d": "Asante.",
+  "swahili-a1-1--vocabulary-8a5c3b42": "mhudumu",
+  "swahili-a1-1--vocabulary-6640f869": "pia",
+  "swahili-a1-1--vocabulary-326d927d": "Habari!",
+  "swahili-a1-1--vocabulary-7992198d": "Sawa.",
+  "swahili-a1-1--vocabulary-0a4e2e8c": "Naomba maji pia.",
+  "swahili-a1-1--vocabulary-4fc4367f": "Naomba menyu, tafadhali.",
+  "swahili-a1-1--vocabulary-392e87b5": "Naomba bili, tafadhali.",
+  "swahili-a1-1--vocabulary-3e9e0364": "Unataka chakula?",
+  "swahili-a1-1--vocabulary-b08a91dc": "Ndiyo.",
+  "swahili-a1-1--vocabulary-cc89d8f9": "Naomba mkate, tafadhali.",
+  "swahili-a1-1--vocabulary-5a66519c": "Naomba wali na maharagwe, tafadhali.",
+  "swahili-a1-1--vocabulary-ea0295ee": "Jumatatu",
+  "swahili-a1-1--vocabulary-e5449259": "Jumanne",
+  "swahili-a1-1--vocabulary-eff394d6": "Jumatano",
+  "swahili-a1-1--vocabulary-5097ae7d": "Alhamisi",
+  "swahili-a1-1--vocabulary-f6104416": "Ijumaa",
+  "swahili-a1-1--vocabulary-28f5389a": "Jumamosi",
+  "swahili-a1-1--vocabulary-0bd82d06": "Jumapili",
+  "swahili-a1-1--vocabulary-287667ba": "Jana ilikuwa Jumapili.",
+  "swahili-a1-1--vocabulary-53fc5caf": "Leo ni Jumatatu.",
+  "swahili-a1-1--vocabulary-267611cc": "Kesho ni Jumanne.",
+  "swahili-a1-1--vocabulary-1dadecd6": "asubuhi",
+  "swahili-a1-1--vocabulary-c2fce5a3": "mchana",
+  "swahili-a1-1--vocabulary-2af90384": "jioni",
+  "swahili-a1-1--vocabulary-47c722bc": "usiku",
+  "swahili-a1-1--vocabulary-8112653a": "kesho asubuhi",
+  "swahili-a1-1--vocabulary-87c65361": "Ninakunywa chai.",
+  "swahili-a1-1--vocabulary-b4fad605": "Ninafanya kazi.",
+  "swahili-a1-1--vocabulary-628ec33a": "Ninasoma Kiswahili.",
+  "swahili-a1-1--vocabulary-b15bded3": "Ninapumzika nyumbani.",
+  "swahili-a1-1--vocabulary-f033f855": "Ninalala.",
+  "swahili-a1-1--vocabulary-4dec4552": "Jumatatu asubuhi ninasoma Kiswahili.",
+  "swahili-a1-1--vocabulary-a90b3fdc": "Siku ya Jumanne jioni ninapumzika nyumbani.",
+  "swahili-a1-1--vocabulary-97e48e86": "Jana nilisoma Kiswahili.",
+  "swahili-a1-1--vocabulary-ec6d8c12": "Leo ninasoma Kiswahili.",
+  "swahili-a1-1--vocabulary-2d222b60": "Kesho nitasoma Kiswahili.",
+  "swahili-a1-1--vocabulary-ad2d14ad": "Januari",
+  "swahili-a1-1--vocabulary-0ca78f63": "Februari",
+  "swahili-a1-1--vocabulary-025d9cab": "Machi",
+  "swahili-a1-1--vocabulary-9fd153da": "Aprili",
+  "swahili-a1-1--vocabulary-33b262ea": "Mei",
+  "swahili-a1-1--vocabulary-ed20fdd1": "Juni",
+  "swahili-a1-1--vocabulary-59a5edc5": "mwezi wa kwanza",
+  "swahili-a1-1--vocabulary-3644f3c5": "mwezi wa pili",
+  "swahili-a1-1--vocabulary-164afe8a": "Julai",
+  "swahili-a1-1--vocabulary-b586a96c": "Agosti",
+  "swahili-a1-1--vocabulary-5dac2c26": "Septemba",
+  "swahili-a1-1--vocabulary-1e56eb9b": "Oktoba",
+  "swahili-a1-1--vocabulary-56e6fa0b": "Novemba",
+  "swahili-a1-1--vocabulary-5f1ecbb3": "Desemba, Disemba",
+  "swahili-a1-1--vocabulary-5c616d15": "mwezi wa Juni",
+  "swahili-a1-1--vocabulary-43d69796": "tarehe tano mwezi wa Juni",
+  "swahili-a1-1--vocabulary-d8416ff0": "tarehe kumi na mbili mwezi wa Machi",
+  "swahili-a1-1--vocabulary-75e5bd64": "saa moja asubuhi",
+  "swahili-a1-1--vocabulary-62ff6da8": "saa mbili asubuhi",
+  "swahili-a1-1--vocabulary-8f5a3d86": "Habari! Mimi ni Amina. Leo ni Jumatatu. Kila Jumatatu, asubuhi ninakunywa chai. Mchana ninafanya kazi. Jioni ninasoma Kiswahili. Usiku ninalala. Jana, Jumapili, nilisoma Kiswahili. Kesho, Jumanne, nitapumzika nyumbani.",
+  "swahili-a1-1--vocabulary-128b8dd9": "Mchana ninafanya kazi.",
+  "swahili-a1-1--vocabulary-949bdda5": "Jioni ninasoma Kiswahili.",
+  "swahili-a1-1--vocabulary-99fe0e41": "Kesho nitapumzika nyumbani.",
+  "swahili-a1-1--vocabulary-cead9133": "Leo ni Ijumaa.",
+  "swahili-a1-1--vocabulary-12aeb14b": "Kesho ni Jumamosi.",
+  "swahili-a1-1--vocabulary-1a3eff0f": "Mchana nitafanya kazi.",
+  "swahili-a1-1--vocabulary-a84bb385": "Nitapumzika nyumbani.",
+  "swahili-a1-1--vocabulary-cdd4c9ea": "Jana ilikuwa Jumatatu.",
+  "swahili-a1-1--vocabulary-6ad64048": "Leo ni Jumanne.",
+  "swahili-a1-1--vocabulary-9e683c3f": "Kesho ni Jumatano.",
+  "swahili-a1-1--vocabulary-15edff8e": "Jumanne jioni ninapumzika nyumbani.",
+  "swahili-a1-1--vocabulary-e57fa36d": "Jana jioni nilisoma Kiswahili.",
+  "swahili-a1-1--vocabulary-ab417781": "Kesho asubuhi nitasoma Kiswahili.",
+  "swahili-a1-1--vocabulary-e545fd4e": "duka",
+  "swahili-a1-1--vocabulary-0965bc41": "soko",
+  "swahili-a1-1--vocabulary-815b67ce": "benki",
+  "swahili-a1-1--vocabulary-2de7cc2e": "hospitali",
+  "swahili-a1-1--vocabulary-8caeccb2": "kituo cha basi",
+  "swahili-a1-1--vocabulary-73b2a197": "Samahani, duka liko wapi?",
+  "swahili-a1-1--vocabulary-8c6b9e96": "Soko liko wapi?",
+  "swahili-a1-1--vocabulary-d3208c5b": "Benki iko wapi?",
+  "swahili-a1-1--vocabulary-d08c349c": "Kituo cha basi kiko wapi?",
+  "swahili-a1-1--vocabulary-2005ece7": "Duka liko karibu na benki.",
+  "swahili-a1-1--vocabulary-ddc08e89": "Geuka kushoto.",
+  "swahili-a1-1--vocabulary-d8cd94c4": "Geuka kulia.",
+  "swahili-a1-1--vocabulary-a59ce226": "Nenda moja kwa moja.",
+  "swahili-a1-1--vocabulary-fb72b48a": "Mkate ni bei gani?",
+  "swahili-a1-1--vocabulary-136088d1": "Ni shilingi kumi.",
+  "swahili-a1-1--vocabulary-8d7e9cc7": "Asha: Samahani, duka liko wapi? Juma: Liko karibu na shule. Nenda moja kwa moja, kisha geuka kushoto. Asha: Asante!",
+  "swahili-a1-1--vocabulary-39bde4e3": "Asha: Mkate ni bei gani? Muuzaji: Ni shilingi kumi. Asha: Sawa, naomba mkate, tafadhali. Muuzaji: Sawa. Asha: Asante.",
+  "swahili-a1-1--vocabulary-b3e27d16": "Liko karibu na shule.",
+  "swahili-a1-1--vocabulary-d2764ac6": "Nenda moja kwa moja, kisha geuka kushoto.",
+  "swahili-a1-1--vocabulary-da92bd59": "Sawa, naomba mkate, tafadhali.",
+  "swahili-a1-1--vocabulary-548c5ef9": "kisha",
+  "swahili-a1-1--vocabulary-fc918b84": "moja",
+  "swahili-a1-1--vocabulary-102860d5": "tano",
+  "swahili-a1-1--vocabulary-a495b62b": "kumi",
+  "swahili-a1-1--vocabulary-eb0f31f3": "Duka liko karibu na shule.",
+  "swahili-a1-1--vocabulary-3d54c405": "kusoma",
+  "swahili-a1-1--vocabulary-29811044": "Mimi ninasoma Kiswahili.",
+  "swahili-a1-1--vocabulary-97d139f5": "Unasoma Kiswahili?",
+  "swahili-a1-1--vocabulary-17566616": "Anasoma Kiswahili.",
+  "swahili-a1-1--vocabulary-563535b4": "Tunasoma Kiswahili.",
+  "swahili-a1-1--vocabulary-05aa74ad": "Mnasoma Kiswahili?",
+  "swahili-a1-1--vocabulary-433043ad": "Wanasoma Kiswahili.",
+  "swahili-a1-1--vocabulary-abcd4f15": "Amina anafanya kazi.",
+  "swahili-a1-1--vocabulary-57005ac7": "Sisi tunapumzika nyumbani.",
+  "swahili-a1-1--vocabulary-b7d3568b": "Wao wanakunywa chai.",
+  "swahili-a1-1--vocabulary-49453333": "Ndiyo, ninasoma Kiswahili.",
+  "swahili-a1-1--vocabulary-db99d83a": "Sisomi Kiswahili.",
+  "swahili-a1-1--vocabulary-53775adb": "Hasomi Kiswahili.",
+  "swahili-a1-1--vocabulary-c729753d": "Hatusomi leo.",
+  "swahili-a1-1--vocabulary-b54b489f": "Unasoma Kiswahili? Hapana, sisomi Kiswahili.",
+  "swahili-a1-1--vocabulary-feff64b3": "Sijui.",
+  "swahili-a1-1--vocabulary-e75cf1e7": "Sielewi.",
+  "swahili-a1-1--vocabulary-6ce812eb": "Samahani, sielewi.",
+  "swahili-a1-1--vocabulary-bc035755": "Tafadhali, sema tena polepole.",
+  "swahili-a1-1--vocabulary-ec7f6b33": "Hapana, sisomi Kiswahili. Na wewe?",
+  "swahili-a1-1--vocabulary-b14d7bc9": "Samahani, sielewi. Tafadhali, sema tena polepole.",
+  "swahili-a1-1--vocabulary-903c74aa": "Mimi ninasoma Kiswahili. Sisi tunapumzika nyumbani.",
+  "swahili-a1-1--vocabulary-d0fe4112": "Yeye hasomi leo.",
+  "swahili-a1-1--vocabulary-f9525e88": "ishirini na moja",
+  "swahili-a1-1--vocabulary-1098cee4": "thelathini na tano",
+  "swahili-a1-1--vocabulary-09cb0958": "arobaini na mbili",
+  "swahili-a1-1--vocabulary-86020674": "hamsini",
+  "swahili-a1-1--vocabulary-c119ab5f": "mia moja",
+  "swahili-a1-1--vocabulary-175ec32f": "mia mbili na hamsini",
+  "swahili-a1-1--vocabulary-1a7f9122": "elfu moja",
+  "swahili-a1-1--vocabulary-a686e960": "elfu mbili na mia tano",
+  "swahili-a1-1--vocabulary-394aa1e5": "shilingi elfu mbili",
+  "swahili-a1-1--vocabulary-03e6823c": "Ni shilingi elfu mbili na mia tano.",
+  "swahili-a1-1--vocabulary-f6d87b1e": "Saa ngapi?",
+  "swahili-a1-1--vocabulary-bff97f65": "saa tatu asubuhi",
+  "swahili-a1-1--vocabulary-50ee2b4b": "saa sita mchana",
+  "swahili-a1-1--vocabulary-7da64826": "saa tisa alasiri",
+  "swahili-a1-1--vocabulary-d602d48a": "saa moja usiku",
+  "swahili-a1-1--vocabulary-d49af684": "saa sita usiku",
+  "swahili-a1-1--vocabulary-3268fa7c": "Tutaonana saa tatu asubuhi.",
+  "swahili-a1-1--vocabulary-548d9444": "Kesho saa tisa alasiri.",
+  "swahili-a1-1--vocabulary-28ba77f4": "Ni shilingi elfu mbili.",
+  "swahili-a1-1--vocabulary-03379cd8": "Tutaonana kesho saa tatu asubuhi.",
+  "swahili-a1-1--vocabulary-21d04ffb": "Tutaonana Jumatatu saa tatu asubuhi.",
+  "swahili-a1-1--vocabulary-9f3398d1": "Tutaonana kesho saa tisa alasiri.",
+  "swahili-a1-1--vocabulary-aaa7f80d": "Mkate ni bei gani? Ni shilingi elfu mbili.",
+  "italian-a1-1--vocabulary-e0edeb34": "Ciao!",
+  "italian-a1-1--vocabulary-b7b8585a": "Buongiorno!",
+  "italian-a1-1--vocabulary-86e0ad80": "Buonasera!",
+  "italian-a1-1--vocabulary-80c816cc": "Arrivederci!",
+  "italian-a1-1--vocabulary-42eddfa9": "Grazie.",
+  "italian-a1-1--vocabulary-8d3c538e": "Prego.",
+  "italian-a1-1--vocabulary-ed4fa85b": "Per favore.",
+  "italian-a1-1--vocabulary-9718c1a4": "Mi scusi.",
+  "italian-a1-1--vocabulary-43e59da8": "Non capisco.",
+  "italian-a1-1--vocabulary-e6780b08": "Più lentamente, per favore.",
+  "italian-a1-1--vocabulary-6200746c": "Sì.",
+  "italian-a1-1--vocabulary-9f253efd": "casa",
+  "italian-a1-1--vocabulary-a2f821ef": "gelato",
+  "italian-a1-1--vocabulary-71e70b9a": "cinema",
+  "italian-a1-1--vocabulary-2fb1a5fc": "non",
+  "italian-a1-1--vocabulary-05033d87": "luna",
+  "italian-a1-1--vocabulary-b7bc03ce": "gatto",
+  "italian-a1-1--vocabulary-f5858a65": "chi",
+  "italian-a1-1--vocabulary-65cdb1c0": "funghi",
+  "italian-a1-1--vocabulary-f790833d": "ciao",
+  "italian-a1-1--vocabulary-d77c9419": "giacca",
+  "italian-a1-1--vocabulary-a3553736": "giro",
+  "italian-a1-1--vocabulary-7d4cab09": "pala",
+  "italian-a1-1--vocabulary-cbcc50e1": "palla",
+  "italian-a1-1--vocabulary-4a469e1e": "parola",
+  "italian-a1-1--vocabulary-964ffed4": "tavolo",
+  "italian-a1-1--vocabulary-c613d7cb": "caffè",
+  "italian-a1-1--vocabulary-8da86358": "Buongiorno. Mi scusi.",
+  "italian-a1-1--vocabulary-9a9cc564": "Grazie. Prego.",
+  "italian-a1-1--vocabulary-87c821d1": "Arrivederci.",
+  "italian-a1-1--vocabulary-3790210e": "chi, cinema",
+  "italian-a1-1--vocabulary-1c290ad9": "pala, palla",
+  "italian-a1-1--vocabulary-1fdeb2d3": "parola, tavolo",
+  "italian-a1-1--vocabulary-3ec02875": "Mi scusi. Non capisco.",
+  "italian-a1-1--vocabulary-150a2e04": "Grazie. Prego. Arrivederci.",
+  "italian-a1-1--vocabulary-f119b74d": "Buongiorno. Arrivederci.",
+  "italian-a1-1--vocabulary-2b3074cc": "chi, funghi",
+  "italian-a1-1--vocabulary-2a8be40a": "più, sì, caffè",
+  "italian-a1-1--vocabulary-c0f6d400": "Come ti chiami?",
+  "italian-a1-1--vocabulary-38ef5253": "Mi chiamo Giulia.",
+  "italian-a1-1--vocabulary-d4a9c54f": "Come si chiama?",
+  "italian-a1-1--vocabulary-cf75f8b6": "Di dove sei?",
+  "italian-a1-1--vocabulary-d3efc29f": "Di dov’è?",
+  "italian-a1-1--vocabulary-6a0d4f34": "Sono di Napoli.",
+  "italian-a1-1--vocabulary-4469ebb4": "essere",
+  "italian-a1-1--vocabulary-89c6aa84": "Io sono di Roma.",
+  "italian-a1-1--vocabulary-84c04ff6": "Tu sei di Bari.",
+  "italian-a1-1--vocabulary-bf7e96d4": "Lei è di Milano.",
+  "italian-a1-1--vocabulary-cf6a419c": "Noi siamo di Roma.",
+  "italian-a1-1--vocabulary-a0cce26e": "Voi siete di Bari.",
+  "italian-a1-1--vocabulary-3daac06b": "Loro sono di Milano.",
+  "italian-a1-1--vocabulary-46f39be3": "Luca è italiano.",
+  "italian-a1-1--vocabulary-1c77a279": "Giulia è italiana.",
+  "italian-a1-1--vocabulary-69ad350a": "Luca e Giulia sono italiani.",
+  "italian-a1-1--vocabulary-4a8370f0": "Giulia e Sara sono italiane.",
+  "italian-a1-1--vocabulary-eacecace": "Claire è francese.",
+  "italian-a1-1--vocabulary-1436e5df": "Claire e Hugo sono francesi.",
+  "italian-a1-1--vocabulary-dcf1b723": "Sono italiana e parlo italiano.",
+  "italian-a1-1--vocabulary-db97bf27": "Parli francese?",
+  "italian-a1-1--vocabulary-a7edf661": "Parla inglese?",
+  "italian-a1-1--vocabulary-4cc6c8da": "Parlo francese e italiano.",
+  "italian-a1-1--vocabulary-4065aa60": "Mi chiamo Luca. Sono di Torino. Sono italiano e parlo italiano. Lei si chiama Claire. È di Lione. È francese e parla francese e italiano.",
+  "italian-a1-1--vocabulary-9cc236c1": "Lei è francese. Parla francese.",
+  "italian-a1-1--vocabulary-e47887fb": "Loro sono francesi.",
+  "italian-a1-1--vocabulary-ad8cde60": "È francese e parla italiano.",
+  "italian-a1-1--vocabulary-8ee4f104": "Sono di Torino.",
+  "italian-a1-1--vocabulary-bb2a620a": "Mi chiamo Sara. Sono di Napoli.",
+  "italian-a1-1--vocabulary-54585365": "Mi chiamo Hugo. Sono di Parigi.",
+  "italian-a1-1--vocabulary-79b09f4d": "Sono francese e parlo francese.",
+  "italian-a1-1--vocabulary-35e7fefc": "E tu?",
+  "italian-a1-1--vocabulary-d4019b6b": "Parli italiano? Sì, parlo italiano.",
+  "italian-a1-1--vocabulary-bfedbe38": "Mi chiamo Giulia. Sono di Roma. Sono italiana.",
+  "italian-a1-1--vocabulary-1cbd52f8": "Mi chiamo Luca. Sono di Torino. Sono italiano.",
+  "italian-a1-1--vocabulary-8a4b3cd8": "Come ti chiami? Mi chiamo Giulia.",
+  "italian-a1-1--vocabulary-b046f6d3": "Di dove sei? Sono di Roma.",
+  "italian-a1-1--vocabulary-56e70a30": "Mi chiamo Sara. Sono di Napoli. Sono italiana.",
+  "italian-a1-1--vocabulary-0ce8e189": "Mi chiamo Hugo. Sono di Parigi. Sono francese.",
+  "italian-a1-1--vocabulary-302cfb49": "Sì, parlo italiano.",
+  "italian-a1-1--vocabulary-2d233a43": "il padre; la madre",
+  "italian-a1-1--vocabulary-44766ccf": "il fratello; la sorella",
+  "italian-a1-1--vocabulary-10a95247": "lo zio; l’amica",
+  "italian-a1-1--vocabulary-717a3e6e": "il libro; la penna",
+  "italian-a1-1--vocabulary-917da327": "lo zaino; l’ombrello",
+  "italian-a1-1--vocabulary-c0b7abf1": "il libro, i libri",
+  "italian-a1-1--vocabulary-febec2bd": "la penna, le penne",
+  "italian-a1-1--vocabulary-e7c1a383": "il padre, i padri",
+  "italian-a1-1--vocabulary-4ad63ae1": "la madre, le madri",
+  "italian-a1-1--vocabulary-dd4f50c2": "lo zaino, gli zaini",
+  "italian-a1-1--vocabulary-9501ea6e": "lo studente, gli studenti",
+  "italian-a1-1--vocabulary-763dfdaa": "l’ombrello, gli ombrelli",
+  "italian-a1-1--vocabulary-06548be9": "l’amica, le amiche",
+  "italian-a1-1--vocabulary-f817210c": "zero, uno, due, tre, quattro",
+  "italian-a1-1--vocabulary-05e372b8": "cinque, sei, sette, otto, nove",
+  "italian-a1-1--vocabulary-062bea2e": "dieci, undici, dodici, tredici, quattordici",
+  "italian-a1-1--vocabulary-3de65201": "quindici, sedici, diciassette, diciotto, diciannove, venti",
+  "italian-a1-1--vocabulary-e755ba86": "io ho; tu hai; lui, lei ha",
+  "italian-a1-1--vocabulary-fbe863cf": "noi abbiamo; voi avete; loro hanno",
+  "italian-a1-1--vocabulary-9ba2949e": "Ho due libri.",
+  "italian-a1-1--vocabulary-8b435362": "La sorella ha tre penne.",
+  "italian-a1-1--vocabulary-8a891595": "Quanti anni hai? Ho venti anni.",
+  "italian-a1-1--vocabulary-a94c66d9": "lo zaino nero; gli zaini neri",
+  "italian-a1-1--vocabulary-ee72d38a": "la penna rossa; le penne rosse",
+  "italian-a1-1--vocabulary-8a26e95e": "il libro blu; i libri blu",
+  "italian-a1-1--vocabulary-338a216d": "il fratello alto; la sorella alta",
+  "italian-a1-1--vocabulary-156f898f": "Mi chiamo Luca. Ho dodici anni. Nella mia famiglia siamo in quattro: mamma Anna, papà Marco, mia sorella Sara e io. Sara ha dieci anni. Io ho due libri blu. Sara ha tre penne rosse. Lo zaino nero è di Sara.",
+  "italian-a1-1--vocabulary-df3403d6": "Nella mia famiglia siamo in quattro.",
+  "italian-a1-1--vocabulary-8e734b41": "mia sorella Sara",
+  "italian-a1-1--vocabulary-01c27793": "Lo zaino è di Sara.",
+  "italian-a1-1--vocabulary-a959a1da": "Ho dodici anni.",
+  "italian-a1-1--vocabulary-c6f9588d": "Sara ha dieci anni.",
+  "italian-a1-1--vocabulary-92d4a617": "due libri; tre penne",
+  "italian-a1-1--vocabulary-5a137e82": "due libri blu",
+  "italian-a1-1--vocabulary-ab3255b4": "tre penne rosse",
+  "italian-a1-1--vocabulary-fee675cf": "lo zaino nero",
+  "italian-a1-1--vocabulary-f1b98937": "Sono Giulia.",
+  "italian-a1-1--vocabulary-af5b7d2c": "Mio fratello Paolo",
+  "italian-a1-1--vocabulary-b91026a3": "Ho sedici anni.",
+  "italian-a1-1--vocabulary-c9c2e1a0": "Paolo ha due zaini.",
+  "italian-a1-1--vocabulary-c13b9fb8": "gli zaini neri",
+  "italian-a1-1--vocabulary-ce13d6c3": "i libri blu",
+  "italian-a1-1--vocabulary-f5c9c7fb": "Ecco gli zaini!",
+  "italian-a1-1--vocabulary-1fd5a91e": "Quanti anni hai?",
+  "italian-a1-1--vocabulary-5c6ddbe2": "Ho diciannove anni.",
+  "italian-a1-1--vocabulary-f8c07c11": "Mia sorella ha venti anni.",
+  "italian-a1-1--vocabulary-47f0fd67": "Mio fratello è alto.",
+  "italian-a1-1--vocabulary-e6a18228": "Mi chiamo Elena. Ho quindici anni.",
+  "italian-a1-1--vocabulary-ad3558c7": "Mia sorella Anna ha tredici anni.",
+  "italian-a1-1--vocabulary-c9454967": "Anna è alta.",
+  "italian-a1-1--vocabulary-a00f025e": "Ho due penne rosse.",
+  "italian-a1-1--vocabulary-cb189b74": "Ho tre libri blu.",
+  "italian-a1-1--vocabulary-4f72b6b3": "lunedì",
+  "italian-a1-1--vocabulary-e7eb0188": "martedì",
+  "italian-a1-1--vocabulary-1626583e": "mercoledì",
+  "italian-a1-1--vocabulary-027ffc37": "giovedì",
+  "italian-a1-1--vocabulary-3aea2541": "venerdì",
+  "italian-a1-1--vocabulary-cc30c398": "sabato e domenica",
+  "italian-a1-1--vocabulary-92d01ce6": "il lunedì",
+  "italian-a1-1--vocabulary-53480866": "È l’una.",
+  "italian-a1-1--vocabulary-1601fe1c": "Sono le sette e mezza.",
+  "italian-a1-1--vocabulary-5b10145c": "alle sette",
+  "italian-a1-1--vocabulary-58b001dd": "all’una e mezza",
+  "italian-a1-1--vocabulary-f9c966c2": "la mattina, la sera",
+  "italian-a1-1--vocabulary-6a3eb74d": "lavorare",
+  "italian-a1-1--vocabulary-2abc3618": "studiare",
+  "italian-a1-1--vocabulary-b585a51b": "mangiare",
+  "italian-a1-1--vocabulary-7f6e762e": "parlare",
+  "italian-a1-1--vocabulary-17937d72": "prendere",
+  "italian-a1-1--vocabulary-719c5d6d": "dormire",
+  "italian-a1-1--vocabulary-c38d9d9d": "Lavoro la mattina.",
+  "italian-a1-1--vocabulary-39161e42": "Studio a casa.",
+  "italian-a1-1--vocabulary-43f80ba1": "Mangio alle sette.",
+  "italian-a1-1--vocabulary-39e19802": "Prendo un caffè.",
+  "italian-a1-1--vocabulary-34bd92c4": "Dormo la sera.",
+  "italian-a1-1--vocabulary-5a3622f7": "ascoltare musica",
+  "italian-a1-1--vocabulary-bde4d935": "leggere un libro",
+  "italian-a1-1--vocabulary-e1ff72ab": "Nel tempo libero ascolto musica.",
+  "italian-a1-1--vocabulary-418fb67d": "Nel tempo libero leggo un libro.",
+  "italian-a1-1--vocabulary-81efe4c3": "Nel tempo libero studio italiano.",
+  "italian-a1-1--vocabulary-27512484": "io parlo, tu parli, lui, lei parla",
+  "italian-a1-1--vocabulary-6acc8d70": "noi parliamo, voi parlate, loro parlano",
+  "italian-a1-1--vocabulary-a5319fd8": "io prendo, tu prendi, lui, lei prende",
+  "italian-a1-1--vocabulary-abdc6264": "noi prendiamo, voi prendete, loro prendono",
+  "italian-a1-1--vocabulary-ea7a050b": "io dormo, tu dormi, lui, lei dorme",
+  "italian-a1-1--vocabulary-6d69d239": "noi dormiamo, voi dormite, loro dormono",
+  "italian-a1-1--vocabulary-7d9412bf": "Non lavoro domenica.",
+  "italian-a1-1--vocabulary-1551e621": "Parli italiano?",
+  "italian-a1-1--vocabulary-3809566a": "Sì, parlo italiano., No, non parlo italiano.",
+  "italian-a1-1--vocabulary-40e93273": "Mi chiamo Luca. Il lunedì lavoro la mattina. Alle sette prendo un caffè e alle sette e mezza lavoro. Il mercoledì studio a casa. La sera parlo italiano. Nel tempo libero ascolto musica e leggo un libro. Domenica non lavoro.",
+  "italian-a1-1--vocabulary-5bcf10a4": "Il mercoledì studio a casa.",
+  "italian-a1-1--vocabulary-d9495073": "Alle sette prendo un caffè.",
+  "italian-a1-1--vocabulary-997f5ea8": "La sera parlo italiano.",
+  "italian-a1-1--vocabulary-7048879f": "Domenica non lavoro.",
+  "italian-a1-1--vocabulary-cfc11080": "Lavori martedì?",
+  "italian-a1-1--vocabulary-814d69a1": "Sì, lavoro.",
+  "italian-a1-1--vocabulary-ce65949b": "Che ore sono?",
+  "italian-a1-1--vocabulary-3044ad4a": "Sono le sette.",
+  "italian-a1-1--vocabulary-e380149e": "alle sette e mezza",
+  "italian-a1-1--vocabulary-12bebd8b": "Non studio a casa.",
+  "italian-a1-1--vocabulary-6cedef9d": "Il lunedì lavoro.",
+  "italian-a1-1--vocabulary-482cc392": "Mangio all’una.",
+  "italian-a1-1--vocabulary-31338145": "Prendo un caffè alle sette.",
+  "italian-a1-1--vocabulary-32e35caf": "Lavori domenica?",
+  "italian-a1-1--vocabulary-438cbc24": "No, non lavoro domenica.",
+  "italian-a1-1--vocabulary-8181b586": "Il venerdì studio.",
+  "italian-a1-1--vocabulary-65d8e705": "La mattina lavoro.",
+  "italian-a1-1--vocabulary-2f643b79": "Alle sette e mezza prendo un caffè.",
+  "italian-a1-1--vocabulary-1631f96a": "All’una mangio.",
+  "italian-a1-1--vocabulary-e5ba9fcd": "Noi parliamo italiano.",
+  "italian-a1-1--vocabulary-148c2284": "un caffè, un cappuccino",
+  "italian-a1-1--vocabulary-8859e2f6": "un panino, un cornetto",
+  "italian-a1-1--vocabulary-236a524f": "una spremuta, un’acqua",
+  "italian-a1-1--vocabulary-2f11a3a6": "il tè, i biscotti",
+  "italian-a1-1--vocabulary-ffb40c5c": "un panino, un espresso",
+  "italian-a1-1--vocabulary-a043c195": "uno spuntino",
+  "italian-a1-1--vocabulary-11b3cd0e": "uno zucchero",
+  "italian-a1-1--vocabulary-1e7f5ea2": "una spremuta, un’aranciata",
+  "italian-a1-1--vocabulary-4f588ad5": "Vorrei un caffè, per favore.",
+  "italian-a1-1--vocabulary-61d224e7": "Vorrei due panini, per favore.",
+  "italian-a1-1--vocabulary-4bededd4": "Grazie!",
+  "italian-a1-1--vocabulary-a637e094": "Mi piace il tè.",
+  "italian-a1-1--vocabulary-3cf5f318": "Mi piacciono i biscotti.",
+  "italian-a1-1--vocabulary-70416ff9": "Non mi piace il caffè.",
+  "italian-a1-1--vocabulary-6249df00": "un tè con latte",
+  "italian-a1-1--vocabulary-03ba22c4": "un caffè senza zucchero",
+  "italian-a1-1--vocabulary-e1c83173": "Sono allergico al latte., Sono allergica al latte.",
+  "italian-a1-1--vocabulary-2a829baf": "il menu",
+  "italian-a1-1--vocabulary-64f97859": "Caffè — 1,50 €",
+  "italian-a1-1--vocabulary-5d072aec": "Cappuccino — 2,00 €",
+  "italian-a1-1--vocabulary-65b6476c": "Panino — 4,00 €",
+  "italian-a1-1--vocabulary-ea7f758f": "Acqua — 1,00 €",
+  "italian-a1-1--vocabulary-085eb7fb": "Quanto costa il caffè?",
+  "italian-a1-1--vocabulary-ebd8c63a": "Costa un euro e cinquanta.",
+  "italian-a1-1--vocabulary-8ebbae64": "Costa quattro euro.",
+  "italian-a1-1--vocabulary-7378c622": "Cliente: Vorrei un caffè e un panino, per favore.",
+  "italian-a1-1--vocabulary-d01e327b": "Cameriere: Altro?",
+  "italian-a1-1--vocabulary-93d9c80a": "Cliente: No, grazie.",
+  "italian-a1-1--vocabulary-ddecd66f": "Il conto, per favore.",
+  "italian-a1-1--vocabulary-67573e80": "Ecco, cinque euro e cinquanta.",
+  "italian-a1-1--vocabulary-07cad313": "due cornetti",
+  "italian-a1-1--vocabulary-98291de3": "Altro da bere?",
+  "italian-a1-1--vocabulary-d6dd808a": "un’acqua",
+  "italian-a1-1--vocabulary-12e2e738": "Naturale o frizzante?",
+  "italian-a1-1--vocabulary-cbb47971": "Naturale, grazie.",
+  "italian-a1-1--vocabulary-9678e629": "Bene.",
+  "italian-a1-1--vocabulary-327d8eef": "Ecco, sei euro.",
+  "italian-a1-1--vocabulary-46ad2aaa": "Vorrei un cappuccino, per favore.",
+  "italian-a1-1--vocabulary-b8b7133e": "Buongiorno, vorrei un panino, per favore.",
+  "italian-a1-1--vocabulary-38b8d9d1": "Vorrei una spremuta, grazie.",
+  "italian-a1-1--vocabulary-552ef0a0": "Quanto costa il panino?",
+  "italian-a1-1--vocabulary-d7850b39": "Mi piace il cappuccino.",
+  "italian-a1-1--vocabulary-97b59669": "Mi piacciono i cornetti.",
+  "italian-a1-1--vocabulary-d537a5a5": "Un tè senza latte, per favore.",
+  "italian-a1-1--vocabulary-8eaaf607": "Vorrei un espresso e un’acqua, per favore.",
+  "italian-a1-1--vocabulary-b46a62fd": "Vorrei due panini, grazie.",
+  "italian-a1-1--vocabulary-f373b805": "Non mi piacciono i biscotti.",
+  "italian-a1-1--vocabulary-b2c25341": "Costa 1,50 €.",
+  "italian-a1-1--vocabulary-2ec67fbf": "Un cappuccino senza zucchero, per favore.",
+  "italian-a1-1--vocabulary-62c7ea23": "la stazione",
+  "italian-a1-1--vocabulary-2b640831": "l'ospedale",
+  "italian-a1-1--vocabulary-9a1bb828": "la farmacia",
+  "italian-a1-1--vocabulary-549e41fb": "il museo",
+  "italian-a1-1--vocabulary-194c7cda": "la fermata",
+  "italian-a1-1--vocabulary-fa5a8a10": "il supermercato",
+  "italian-a1-1--vocabulary-3749e7b3": "C'è una farmacia.",
+  "italian-a1-1--vocabulary-6b47ff3e": "Ci sono due fermate.",
+  "italian-a1-1--vocabulary-4710338f": "C'è un museo qui?",
+  "italian-a1-1--vocabulary-65683843": "Dov'è la farmacia?",
+  "italian-a1-1--vocabulary-30438f2e": "È vicino alla stazione.",
+  "italian-a1-1--vocabulary-570cefe7": "Il museo è di fronte al supermercato.",
+  "italian-a1-1--vocabulary-314c3aef": "Le fermate sono a sinistra.",
+  "italian-a1-1--vocabulary-baf3b6eb": "vicino al museo",
+  "italian-a1-1--vocabulary-0463b018": "di fronte alla farmacia",
+  "italian-a1-1--vocabulary-1894e0b0": "vicino all'ospedale",
+  "italian-a1-1--vocabulary-8de04457": "in via Roma",
+  "italian-a1-1--vocabulary-7385cc5c": "a destra della stazione",
+  "italian-a1-1--vocabulary-082efa11": "a sinistra del museo",
+  "italian-a1-1--vocabulary-88d87fe4": "fermata autobus",
+  "italian-a1-1--vocabulary-7257416c": "linea 2",
+  "italian-a1-1--vocabulary-18b5272b": "Stazione, Museo",
+  "italian-a1-1--vocabulary-37732d4d": "Scusi, dov'è la stazione?",
+  "italian-a1-1--vocabulary-bc737339": "Sì, certo.",
+  "italian-a1-1--vocabulary-a15e428d": "Vada sempre dritto.",
+  "italian-a1-1--vocabulary-10ae5962": "Poi giri a destra.",
+  "italian-a1-1--vocabulary-b094ae8b": "La stazione è vicino alla farmacia.",
+  "italian-a1-1--vocabulary-15b4c4dc": "due fermate dell'autobus",
+  "italian-a1-1--vocabulary-6582157f": "Grazie mille! — Prego!",
+  "italian-a1-1--vocabulary-a1646cc8": "Scusi, dov'è la farmacia?",
+  "italian-a1-1--vocabulary-c91e19d1": "C'è una farmacia qui vicino?",
+  "italian-a1-1--vocabulary-5a1e64e4": "Vada sempre dritto, poi giri a sinistra.",
+  "italian-a1-1--vocabulary-b943307e": "Giri a destra.",
+  "italian-a1-1--vocabulary-c749b613": "Scusa, dov'è il museo?",
+  "italian-a1-1--vocabulary-851951ce": "Vai sempre dritto, poi gira a destra.",
+  "italian-a1-1--vocabulary-6c710a0d": "Non lo so.",
+  "italian-a1-1--vocabulary-89d93c73": "C'è una farmacia in via Roma.",
+  "italian-a1-1--vocabulary-6491d191": "La farmacia è vicino alla stazione.",
+  "italian-a1-1--vocabulary-f7474b24": "Le fermate sono di fronte al museo.",
+  "italian-a1-1--vocabulary-ce11a4a2": "Vai dritto, poi gira a sinistra.",
+  "italian-a1-1--vocabulary-c34a55a3": "Il museo è vicino alla farmacia.",
+  "italian-a1-1--vocabulary-3dc0321d": "ventuno, ventidue, ventitré",
+  "italian-a1-1--vocabulary-d2bd7742": "ventotto, trentuno, trentotto",
+  "italian-a1-1--vocabulary-33d0ea12": "quarantadue, novantanove, cento",
+  "italian-a1-1--vocabulary-bf03c587": "gennaio, febbraio, marzo",
+  "italian-a1-1--vocabulary-68c86b21": "aprile, maggio, giugno",
+  "italian-a1-1--vocabulary-29467687": "luglio, agosto, settembre",
+  "italian-a1-1--vocabulary-7b1d9b83": "ottobre, novembre, dicembre",
+  "italian-a1-1--vocabulary-3fc79438": "Oggi è il primo marzo.",
+  "italian-a1-1--vocabulary-dfd5ffaa": "È il ventitré marzo.",
+  "italian-a1-1--vocabulary-0e977e67": "L’appuntamento è martedì 23 marzo alle 15.",
+  "italian-a1-1--vocabulary-83848484": "In estate fa caldo.",
+  "italian-a1-1--vocabulary-9952632c": "In inverno fa freddo.",
+  "italian-a1-1--vocabulary-c6c71b65": "Oggi c’è il sole.",
+  "italian-a1-1--vocabulary-a63d1a74": "Oggi piove.",
+  "italian-a1-1--vocabulary-230eeaaa": "Andiamo al parco alle sedici?",
+  "italian-a1-1--vocabulary-77583a2e": "Mi dispiace, non posso. E alle diciassette?",
+  "italian-a1-1--vocabulary-d3baaedf": "Sì, volentieri. Ci vediamo!",
+  "italian-a1-1--vocabulary-9dc2e7d2": "Va bene.",
+  "italian-a1-1--vocabulary-0e89ebd2": "Martedì 23 marzo, ore 15: appuntamento.",
+  "italian-a1-1--vocabulary-4e306d77": "Mercoledì 24 marzo, ore 16: libero.",
+  "italian-a1-1--vocabulary-5171d4a3": "Anna: Andiamo al bar martedì 23 marzo alle 15? Marco: Mi dispiace, non posso: ho un appuntamento. E mercoledì 24 marzo alle 16? Anna: Sì, volentieri! Ci vediamo al bar alle 16.",
+  "italian-a1-1--vocabulary-99b64039": "Ho un appuntamento.",
+  "italian-a1-1--vocabulary-c315a9b2": "E mercoledì?",
+  "italian-a1-1--vocabulary-05020d16": "Sì, volentieri!",
+  "italian-a1-1--vocabulary-c4239c49": "Ciao Marco! Mercoledì 24 marzo alle 16 al bar. A presto, Anna",
+  "italian-a1-1--vocabulary-c3dadae3": "Oggi è sabato 8 maggio.",
+  "italian-a1-1--vocabulary-1586d790": "Che tempo fa? C’è il sole.",
+  "italian-a1-1--vocabulary-2fecaa5e": "alle sedici",
+  "italian-a1-1--vocabulary-3a36cbe5": "alle diciassette",
+  "italian-a1-1--vocabulary-83bfa5fd": "al parco",
+  "italian-a1-1--vocabulary-a9ee7903": "Mi dispiace, alle sedici non posso.",
+  "italian-a1-1--vocabulary-bed1f371": "E alle diciassette?",
+  "italian-a1-1--vocabulary-56de2e45": "Sì, va bene.",
+  "italian-a1-1--vocabulary-8191f051": "Che giorno è oggi? È il ventitré marzo.",
+  "italian-a1-1--vocabulary-3df6eed7": "È il primo maggio.",
+  "italian-a1-1--vocabulary-6d5e83bd": "Che tempo fa? Piove.",
+  "italian-a1-1--vocabulary-5095a70e": "in estate",
+  "italian-a1-1--vocabulary-a491a081": "Andiamo al bar alle 15?",
+  "italian-a1-1--vocabulary-522f41ff": "Mi dispiace, non posso. E alle 16?",
+  "italian-a1-1--vocabulary-ab2695b1": "Sì, volentieri. Ci vediamo al bar alle 16.",
+  "italian-a1-1--vocabulary-16c4d6b8": "Mercoledì 24 marzo alle 16 al bar.",
+  "italian-a1-1--vocabulary-3e7b5fa0": "Ciao Marco! Andiamo al bar mercoledì alle 16? A presto, Anna",
+  "italian-a1-1--vocabulary-c68dcb70": "Sì, volentieri! Ci vediamo alle 16.",
+  "italian-a1-1--vocabulary-52318096": "Mi dispiace, non posso. E alle 17?",
+  "italian-a1-1--vocabulary-5bfaada3": "Oggi c’è il sole. Andiamo al parco?"
 }

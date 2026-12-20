@@ -49,8 +49,10 @@ nor a suitable voice is available, the button is disabled.
 
 To generate MP3 recordings with the OpenAI API, use an account with API access and sufficient
 credits. Generation requires an internet connection and sends the listening transcripts and
-lesson examples to OpenAI; it may incur charges for each distinct recording. The audio is
-AI-generated. The first vocabulary generation currently makes hundreds of requests. Generated
+lesson examples to OpenAI; it may incur charges for each request. Dialogues use a separate
+request per turn, so regenerating them makes multiple requests. The audio is AI-generated.
+Install `ffmpeg` with the `libmp3lame` encoder to combine dialogue turns into one MP3.
+The first vocabulary generation currently makes hundreds of requests. Generated
 files can be played without an API connection. To use the key stored in the Linux secret service,
 run:
 
@@ -63,16 +65,29 @@ files go into `public/audio/`; commit them **and** `src/audio-manifest.json`, th
 the site. Identical examples are recorded once per course and reused throughout that course. To
 update the audio later, run the same command: existing recordings with unchanged text are skipped.
 Changed or missing recordings are generated; `-- --force` regenerates all recordings and incurs
-additional charges. If the text changes, the old recording is not used until it is regenerated.
+additional charges. Use `npm run audio:generate -- --listening-only` to generate listening
+recordings without generating vocabulary; add `--force` to regenerate every listening recording.
+For listening, changes to the voice or turns also trigger regeneration. If the text or the
+generated recording's voice configuration changes, the old recording is not used until it is
+regenerated.
 
-The generator saves each response before updating the recording and manifest, and resumes saved
-responses after an interruption. Only one generator can run at a time. If it reports a leftover
+Listening input is defined in `src/listening-audio.json`, keyed by course and lesson ID. Each
+ordered turn specifies its OpenAI `voice` and spoken `text`; include `speaker` for labels present
+in the transcript. Speaker labels are displayed in the transcript but are not spoken. Use the
+same voice for each appearance of a speaker and different voices for different speakers.
+Unlabelled dialogues can also be split into turns with different voices. The turns, including
+any speaker labels, must reconstruct the lesson transcript. The output remains one MP3 per
+lesson, and `src/audio-manifest.json` records its transcript and voice configuration.
+
+The generator saves each turn before updating the recording and manifest, and resumes saved
+turns after an interruption. Only one generator can run at a time. If it reports a leftover
 lock, first make sure no generator is running, then remove the empty `.audio-generation.lock`
 directory and rerun. If it reports an unfinished request without saved audio, the request may
 already have been charged and cannot be recovered automatically. Check OpenAI usage and decide
-whether to retry before removing `.audio-generation.pending.json`; the next run will send a new
-request and may charge again. Keep the ignored `.audio-generation.*` files until recovery is
-complete, and do not run generators in separate copies of the repository at the same time.
+whether to retry before removing `.audio-generation.pending.json`; the next run will restart that
+recording, including any previously saved turns, and may charge again. Keep the ignored
+`.audio-generation.*` files until recovery is complete, and do not run generators in separate
+copies of the repository at the same time.
 
 ## GitHub Pages
 

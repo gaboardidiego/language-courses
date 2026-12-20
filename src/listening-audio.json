@@ -1,0 +1,148 @@
+{
+  "swahili-a1-1--unit-0-everyday-words-listening": [
+    {
+      "voice": "coral",
+      "text": "Hii ni shule. Hiki ni kiti. Kiti kiko hapa. Hii ni meza. Hii ni chupa. Chupa iko mezani. Haya ni maji safi."
+    }
+  ],
+  "swahili-a1-1--unit-1-first-conversation-listening": [
+    { "speaker": "Asha", "voice": "coral", "text": "Habari?" },
+    { "speaker": "Baraka", "voice": "onyx", "text": "Nzuri, asante. Habari yako?" },
+    { "speaker": "Asha", "voice": "coral", "text": "Nzuri, asante. Naitwa Asha. Unaitwa nani?" },
+    { "speaker": "Baraka", "voice": "onyx", "text": "Naitwa Baraka. Unatoka wapi?" },
+    { "speaker": "Asha", "voice": "coral", "text": "Ninatoka Kenya. Na wewe?" },
+    { "speaker": "Baraka", "voice": "onyx", "text": "Ninatoka Uganda." },
+    { "speaker": "Asha", "voice": "coral", "text": "Kwaheri, Baraka!" },
+    { "speaker": "Baraka", "voice": "onyx", "text": "Kwaheri, Asha!" }
+  ],
+  "swahili-a1-1--unit-2-listening": [
+    { "speaker": "Asha", "voice": "coral", "text": "Habari, Musa. Unaishi wapi?" },
+    { "speaker": "Musa", "voice": "onyx", "text": "Ninaishi Mwanza. Unaishi wapi, Asha?" },
+    { "speaker": "Asha", "voice": "coral", "text": "Ninaishi Tanga." },
+    { "speaker": "Musa", "voice": "onyx", "text": "Una miaka mingapi?" },
+    { "speaker": "Asha", "voice": "coral", "text": "Nina miaka kumi na tisa. Wewe je?" },
+    { "speaker": "Musa", "voice": "onyx", "text": "Nina miaka kumi na sita." },
+    { "speaker": "Asha", "voice": "coral", "text": "Huyu ni nani?" },
+    { "speaker": "Musa", "voice": "onyx", "text": "Huyu ni dada yangu, Rehema. Anaishi Mwanza." }
+  ],
+  "swahili-a1-1--unit-3-listening-to-an-order": [
+    { "speaker": "Mhudumu", "voice": "onyx", "text": "Karibu." },
+    { "speaker": "Mteja", "voice": "coral", "text": "Asante. Nina kiu. Naomba chai, tafadhali." },
+    { "speaker": "Mhudumu", "voice": "onyx", "text": "Sawa. Unataka chakula?" },
+    { "speaker": "Mteja", "voice": "coral", "text": "Ndiyo, naomba mkate." },
+    { "speaker": "Mhudumu", "voice": "onyx", "text": "Sawa." },
+    { "speaker": "Mteja", "voice": "coral", "text": "Asante." }
+  ],
+  "swahili-a1-1--unit-4-listening-jumas-plans": [
+    {
+      "voice": "onyx",
+      "text": "Habari! Mimi ni Juma. Leo ni Ijumaa. Jana, Alhamisi, nilisoma Kiswahili. Leo asubuhi ninakunywa chai. Leo mchana nitafanya kazi. Kesho, Jumamosi, nitapumzika nyumbani. Jumapili asubuhi nitasoma Kiswahili."
+    }
+  ],
+  "swahili-a1-1--unit-5-listening-town-and-shop": [
+    { "speaker": "Rehema", "voice": "coral", "text": "Samahani, kituo cha basi kiko wapi?" },
+    {
+      "speaker": "Musa",
+      "voice": "onyx",
+      "text": "Kiko karibu na benki. Nenda moja kwa moja, kisha geuka kulia."
+    },
+    { "speaker": "Rehema", "voice": "coral", "text": "Asante." },
+    { "speaker": "Rehema", "voice": "coral", "text": "Ndizi moja ni bei gani?" },
+    { "speaker": "Muuzaji", "voice": "ash", "text": "Ni shilingi tano." },
+    { "speaker": "Rehema", "voice": "coral", "text": "Sawa, naomba ndizi moja, tafadhali." },
+    { "speaker": "Muuzaji", "voice": "ash", "text": "Sawa." },
+    { "speaker": "Rehema", "voice": "coral", "text": "Asante." }
+  ],
+  "swahili-a1-1--unit-6-listening-repair": [
+    { "speaker": "Juma", "voice": "onyx", "text": "Unasoma Kiswahili?" },
+    {
+      "speaker": "Asha",
+      "voice": "coral",
+      "text": "Samahani, sielewi. Tafadhali, sema tena polepole."
+    },
+    { "speaker": "Juma", "voice": "onyx", "text": "Unasoma Kiswahili?" },
+    { "speaker": "Asha", "voice": "coral", "text": "Ndiyo, ninasoma Kiswahili. Na wewe?" },
+    { "speaker": "Juma", "voice": "onyx", "text": "Ndiyo, ninasoma Kiswahili." }
+  ],
+  "swahili-a1-1--unit-7-listening-market-meeting": [
+    { "speaker": "Asha", "voice": "coral", "text": "Habari! Mkate ni bei gani?" },
+    { "speaker": "Muuzaji", "voice": "ash", "text": "Ni shilingi elfu mbili." },
+    { "speaker": "Asha", "voice": "coral", "text": "Naomba mkate, tafadhali." },
+    { "speaker": "Muuzaji", "voice": "ash", "text": "Sawa." },
+    { "speaker": "Asha", "voice": "coral", "text": "Asante." },
+    { "speaker": "Juma", "voice": "onyx", "text": "Tutaonana kesho saa tatu asubuhi." },
+    { "speaker": "Asha", "voice": "coral", "text": "Sawa, kwaheri!" }
+  ],
+  "italian-a1-1--it-unit-0-listening": [
+    { "voice": "coral", "text": "Buongiorno. Mi scusi." },
+    { "voice": "onyx", "text": "Buongiorno." },
+    { "voice": "coral", "text": "Non capisco. Più lentamente, per favore." },
+    { "voice": "onyx", "text": "Sì." },
+    { "voice": "coral", "text": "Grazie." },
+    { "voice": "onyx", "text": "Prego." },
+    { "voice": "coral", "text": "Arrivederci." },
+    { "voice": "onyx", "text": "Arrivederci." }
+  ],
+  "italian-a1-1--it-unit-1-listening": [
+    {
+      "speaker": "Sara",
+      "voice": "coral",
+      "text": "Ciao, mi chiamo Sara. Sono di Napoli. Sono italiana e parlo italiano. E tu?"
+    },
+    {
+      "speaker": "Hugo",
+      "voice": "onyx",
+      "text": "Ciao, mi chiamo Hugo. Sono di Parigi. Sono francese e parlo francese."
+    },
+    { "speaker": "Sara", "voice": "coral", "text": "Parli italiano?" },
+    { "speaker": "Hugo", "voice": "onyx", "text": "Sì, parlo italiano." }
+  ],
+  "italian-a1-1--it-unit-2-listening": [
+    {
+      "voice": "coral",
+      "text": "Ciao, sono Giulia. Ho sedici anni. Mio fratello Paolo ha diciotto anni. Paolo ha due zaini neri. Io ho tre libri blu. Ecco gli zaini e i libri!"
+    }
+  ],
+  "italian-a1-1--it-unit-3-routines-listening": [
+    { "speaker": "Anna", "voice": "coral", "text": "Che ore sono?" },
+    { "speaker": "Marco", "voice": "onyx", "text": "Sono le sette." },
+    { "speaker": "Anna", "voice": "coral", "text": "Lavori martedì?" },
+    {
+      "speaker": "Marco",
+      "voice": "onyx",
+      "text": "Sì, lavoro. Alle sette e mezza prendo un caffè. La sera non studio a casa. Nel tempo libero ascolto musica."
+    }
+  ],
+  "italian-a1-1--it-unit-4-listening": [
+    {
+      "speaker": "Cliente",
+      "voice": "coral",
+      "text": "Buongiorno! Vorrei un cappuccino e due cornetti, per favore."
+    },
+    { "speaker": "Cameriere", "voice": "onyx", "text": "Altro da bere?" },
+    { "speaker": "Cliente", "voice": "coral", "text": "Un’acqua, per favore." },
+    { "speaker": "Cameriere", "voice": "onyx", "text": "Naturale o frizzante?" },
+    { "speaker": "Cliente", "voice": "coral", "text": "Naturale, grazie." },
+    { "speaker": "Cameriere", "voice": "onyx", "text": "Bene." },
+    { "speaker": "Cliente", "voice": "coral", "text": "Il conto, per favore." },
+    { "speaker": "Cameriere", "voice": "onyx", "text": "Ecco, sei euro." },
+    { "speaker": "Cliente", "voice": "coral", "text": "Grazie!" }
+  ],
+  "italian-a1-1--it-unit-5-listening": [
+    { "voice": "coral", "text": "Scusi, dov'è la stazione?" },
+    {
+      "voice": "onyx",
+      "text": "Sì, certo. Vada sempre dritto, poi giri a destra. La stazione è vicino alla farmacia. Alla stazione ci sono due fermate dell'autobus."
+    },
+    { "voice": "coral", "text": "Grazie mille!" },
+    { "voice": "onyx", "text": "Prego!" }
+  ],
+  "italian-a1-1--it-unit-6-plans-listening": [
+    { "voice": "coral", "text": "Ciao, Luca! Oggi è sabato otto maggio. Che tempo fa?" },
+    { "voice": "onyx", "text": "C’è il sole." },
+    { "voice": "coral", "text": "Andiamo al parco oggi alle sedici?" },
+    { "voice": "onyx", "text": "Mi dispiace, alle sedici non posso." },
+    { "voice": "coral", "text": "E alle diciassette?" },
+    { "voice": "onyx", "text": "Sì, va bene. Ci vediamo al parco alle diciassette." }
+  ]
+}

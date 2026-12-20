@@ -1,5 +1,6 @@
 import { courses } from './content/index.js';
 import audioManifest from './audio-manifest.json';
+import listeningAudio from './listening-audio.json';
 import { vocabularyAudioId, vocabularyAudioText } from './vocabulary-audio.js';
 import {
   activityProgress,
@@ -218,7 +219,12 @@ function exerciseMarkup(exercise, index, activityId, completed) {
 
 function audioMarkup(lesson) {
   const audioId = `${course.id}--${lesson.id}`;
-  const generated = audioManifest[audioId] === lesson.audio.text;
+  const recording = audioManifest[audioId];
+  const generated =
+    typeof recording === 'string'
+      ? recording === lesson.audio.text
+      : recording?.text === lesson.audio.text &&
+        JSON.stringify(recording.segments) === JSON.stringify(listeningAudio[audioId]);
   const player = generated
     ? `<audio controls preload="none" src="${import.meta.env.BASE_URL}audio/${escapeHtml(audioId)}.mp3">Your browser does not support audio playback.</audio><p class="audio-help">Audio generated with AI.</p>`
     : `<button class="button button-dark speech-button" type="button" data-speech>${icon('play')} Play listening audio</button><p class="audio-help" data-speech-status>Checking for a ${escapeHtml(course.language)} voice on your device…</p>`;

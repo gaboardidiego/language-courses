@@ -1,6 +1,8 @@
 import { existsSync } from 'node:fs';
 import { describe, expect, it } from 'vitest';
 import audioManifest from '../audio-manifest.json';
+import listeningAudio from '../listening-audio.json';
+import { validateSegments } from '../../scripts/generate-audio.js';
 import { courses } from './index.js';
 import { vocabularyAudioId, vocabularyAudioText } from '../vocabulary-audio.js';
 
@@ -87,10 +89,24 @@ describe('course content', () => {
         }
       }
     }
-    for (const [id, transcript] of Object.entries(audioManifest)) {
+    for (const [id, recording] of Object.entries(audioManifest)) {
       expect(audioIds.has(id)).toBe(true);
-      expect(typeof transcript).toBe('string');
+      expect(typeof (typeof recording === 'string' ? recording : recording.text)).toBe('string');
       expect(existsSync(`public/audio/${id}.mp3`)).toBe(true);
     }
+  });
+
+  it('defines matching voice turns for every listening transcript', () => {
+    const ids = new Set();
+    for (const course of courses) {
+      for (const unit of course.units) {
+        for (const lesson of unit.lessons.filter((item) => item.audio)) {
+          const id = `${course.id}--${lesson.id}`;
+          ids.add(id);
+          expect(() => validateSegments(id, lesson.audio.text, listeningAudio[id])).not.toThrow();
+        }
+      }
+    }
+    expect(new Set(Object.keys(listeningAudio))).toEqual(ids);
   });
 });
