@@ -1,0 +1,91 @@
+# Lugha
+
+A static, mobile-friendly language-learning site. Swahili A1.1 contains 25 original lessons,
+with vocabulary, reading, listening, offline speaking and writing practice, six summaries and
+six check-ins. A1.1 is the first part of this course's A1, not a separate official CEFR level;
+the rest of A1 and A2–C1 are not yet available.
+
+## Run and check locally
+
+Use Node.js 22.13 or later (or Node.js 24+):
+
+```sh
+npm ci
+npm run dev
+```
+
+Open the address printed by Vite. Before pushing, run:
+
+```sh
+npm run format:check
+npm run lint
+npm test
+npm run build
+```
+
+The site saves completed exercises in browser local storage. Progress is specific to the browser
+and device, is not synchronized, and is lost if that site's browser data is cleared. Checking an
+answer counts as completed even if it is incorrect; you can always retry. Speaking and writing
+activities are self-reported using Continue.
+The site warns if it cannot read or save progress.
+
+## Listening audio
+
+Each listening lesson includes a transcript and translation. If generated recordings have not been
+added, the site uses an installed Swahili browser voice when one is available. Voice availability
+and quality depend on the device; if no Swahili voice is installed, the transcript remains
+available.
+
+To generate MP3 recordings with the OpenAI API, use an account with API access and sufficient
+credits. This sends the listening transcripts to OpenAI and may incur charges. The audio is
+AI-generated. To use the key stored in the Linux secret service, run:
+
+```sh
+OPENAI_API_KEY="$(secret-tool lookup service ddai account openai)" npm run audio:generate
+```
+
+Alternatively set `OPENAI_API_KEY` securely in the environment. Never commit the key. Generated
+files go into `public/audio/`; commit them **and** `src/audio-manifest.json`, then push to rebuild
+the site. To update the audio later, run the same command: existing recordings with unchanged
+transcripts are skipped. Changed or missing recordings are generated; `-- --force` regenerates
+all recordings and incurs additional charges. If a transcript changes, the old recording is not
+used until it is regenerated.
+
+The generator saves each response before updating the recording and manifest, and resumes saved
+responses after an interruption. Only one generator can run at a time. If it reports a leftover
+lock, first make sure no generator is running, then remove the empty `.audio-generation.lock`
+directory and rerun. If it reports an unfinished request without saved audio, the request may
+already have been charged and cannot be recovered automatically. Check OpenAI usage and decide
+whether to retry before removing `.audio-generation.pending.json`; the next run will send a new
+request and may charge again. Keep the ignored `.audio-generation.*` files until recovery is
+complete, and do not run generators in separate copies of the repository at the same time.
+
+## GitHub Pages
+
+The included Actions workflow checks formatting, lint, tests and the build for pull requests and
+pushes to `main`. Successful pushes to `main` upload and deploy the built site with GitHub Pages.
+The build uses relative asset paths and hash-based navigation, so it works under a repository
+subpath.
+
+In the repository's **Settings → Pages**, choose **GitHub Actions** as the build source. Enable
+Actions if needed. GitHub Pages for a private repository requires an eligible GitHub plan; if
+Pages settings are unavailable, upgrade the plan or change visibility only if appropriate. After
+Pages is enabled, push the project to `main` or run the workflow manually on `main`. The Pages
+URL appears in Settings and the deployment job. No access token is needed in the workflow.
+
+## Adding course content
+
+Content lives in `src/content/`. Add a language or level as a separate entry in the `courses`
+registry in the course index; the course selector appears when multiple courses are available,
+and their progress is stored separately. Each course contains units, and each unit has lessons, a
+summary and an exam. Lessons have a stable ID, skill, explanation blocks and exercises; listening
+lessons also include a transcript and English translation. Examples use `text` for the target
+language and `en` for the English translation. Exercises use `choice`,
+`boolean`, `text` or `continue`. Graded questions include an answer and an individual explanation;
+`continue` is for self-reported offline practice. Keep IDs stable to preserve saved progress and
+add focused tests when changing the content model.
+
+The A1 learning goal is based on the
+[Council of Europe CEFR global scale](https://www.coe.int/en/web/common-european-framework-reference-languages/table-1-cefr-3.3-common-reference-levels-global-scale/).
+The choice of beginner topics was also informed by the
+[University of Queensland Swahili Level 1 course outline](https://iml.uq.edu.au/files/47013/Swahili%20Level%201%20-%20Web%20Content%20current%202026.pdf).
